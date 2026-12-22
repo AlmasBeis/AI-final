@@ -1,0 +1,37 @@
+chunking:
+  chunk_overlap: 60
+  chunk_size: 400
+embedding:
+  batch_size: 16
+  device: auto
+  model: intfloat/multilingual-e5-small
+ingest:
+  header_footer_ratio: 0.5
+  min_chars_per_page: 50
+  ocr_dpi: 250
+  ocr_language: eng
+llm:
+  host: http://127.0.0.1:11434
+  model: qwen3:4b-instruct
+  num_ctx: 4096
+  num_predict: 768
+  seed: 42
+  temperature: 0
+  timeout: 300
+paths:
+  app_log: results/app_log.csv
+  chroma_dir: data/chroma
+  chunks_file: data/processed/chunks_{chunk_size}.jsonl
+  pages_file: data/processed/pages.jsonl
+  pilot_file: data/eval/pilot.csv
+  questions_file: data/eval/questions.csv
+  raw_dir: data/raw
+  runs_dir: results/runs
+retrieval:
+  decompose: false
+  method: rerank
+  reranker:
+    batch_size: 8
+    candidates: 20
+    model: cross-encoder/mmarco-mMiniLMv2-L12-H384-v1
+  top_k: 5

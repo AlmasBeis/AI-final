@@ -1,0 +1,3 @@
+system,n,correct,accuracy,unsupported,cited,support,median_s,p95_s
+baseline,200,60,0.3,0.34,0,,1.51,5.168499999999997
+rag,200,120,0.6,0.03,131,0.9236641221374046,3.515,12.952999999999989

@@ -1,0 +1,143 @@
+[
+  {
+    "id": "p09",
+    "answer": "Assignment 5. Subclass Sandbox implementation [CSE2378/CSE2378_syllabus.pdf, p. 2]\n\n**Lecture** — The subclass gets the operations from the base class through protected methods. [CSE2378/lecture_06.pdf, p. 5]",
+    "steps": [
+      {
+        "query": "Which pattern is assigned for week 6?",
+        "scope": "any",
+        "status": "cited",
+        "hits": 5
+      },
+      {
+        "query": "In the Subclass Sandbox pattern, where does the subclass get the operations?",
+        "scope": "lecture",
+        "status": "cited",
+        "hits": 5
+      }
+    ],
+    "evidence": [
+      {
+        "answer": "Assignment 5. Subclass Sandbox implementation",
+        "quote": "6 | Assignment 5. Subclass Sandbox implementation | 3",
+        "id": 3,
+        "citation": "[CSE2378/CSE2378_syllabus.pdf, p. 2]",
+        "scope": "any"
+      },
+      {
+        "id": 10,
+        "quote": "The other protected methods, move(), playSound(), and spawnParticles(), are the provided operations. These are what the subclasses will call in their implementation of activate().",
+        "answer": "The subclass gets the operations from the base class through protected methods.",
+        "citation": "[CSE2378/lecture_06.pdf, p. 5]",
+        "scope": "lecture"
+      }
+    ],
+    "latency_s": 25.03,
+    "sources": [
+      "CSE2378/CSE2378_syllabus.pdf:3",
+      "CSE2378/lecture_06.pdf:1",
+      "CSE2378/CSE2378_syllabus.pdf:2",
+      "CSE2378/lecture_06.pdf:3",
+      "CSE2378/CSE2378_syllabus.pdf:4",
+      "CSE2378/lecture_06.pdf:7",
+      "CSE2378/CSE2378_syllabus.pdf:1",
+      "CSE2378/lecture_06.pdf:13",
+      "CSE2378/lecture_05_3.pdf:1",
+      "CSE2378/lecture_06.pdf:5"
+    ]
+  },
+  {
+    "id": "csm_p09",
+    "answer": "The topic scheduled for week 7 is 'Lecture #7. Administering a Secure Network. Investigation of incidents related to administering a secure network.' [CSM/Mukasheva_Assel_Cyber Security Management.pdf, p. 3]\n\nThe administrator’s work is continuous because there is no network that will always perform its functions without problems, so the administrator must keep an eye on it all the time. [CSM/Lecture_CSM_7.pdf, p. 2]",
+    "steps": [
+      {
+        "query": "What topic is scheduled for week 7 of CSM?",
+        "scope": "any",
+        "status": "cited",
+        "hits": 5
+      },
+      {
+        "query": "why is the administrator’s work continuous?",
+        "scope": "any",
+        "status": "cited",
+        "hits": 5
+      }
+    ],
+    "evidence": [
+      {
+        "id": 1,
+        "quote": "Lecture #7. Administering a Secure Network. Investigation of incidents related to administering a secure network.",
+        "answer": "The topic scheduled for week 7 is 'Lecture #7. Administering a Secure Network. Investigation of incidents related to administering a secure network.'",
+        "citation": "[CSM/Mukasheva_Assel_Cyber Security Management.pdf, p. 3]",
+        "scope": "any"
+      },
+      {
+        "id": 2,
+        "quote": "There is no network that will always perform its functions without problems. Therefore, you will have to keep an eye on it all the time.",
+        "answer": "The administrator’s work is continuous because there is no network that will always perform its functions without problems, so the administrator must keep an eye on it all the time.",
+        "citation": "[CSM/Lecture_CSM_7.pdf, p. 2]",
+        "scope": "any"
+      }
+    ],
+    "latency_s": 7.68,
+    "sources": [
+      "CSM/Mukasheva_Assel_Cyber Security Management.pdf:3",
+      "CSM/Lecture_CSM_7.pdf:2",
+      "CSM/Lecture_CSM_7.pdf:1",
+      "CSM/Lecture_CSM_7.pdf:5",
+      "CSM/Mukasheva_Assel_Cyber Security Management.pdf:5",
+      "CSM/Lecture_CSM_7.pdf:3",
+      "CSM/Mukasheva_Assel_Cyber Security Management.pdf:2",
+      "CSM/Lecture_CSM_7.pdf:6",
+      "CSM/Mukasheva_Assel_Cyber Security Management.pdf:2",
+      "CSM/Lecture_CSM_7.pdf:4"
+    ]
+  },
+  {
+    "id": "padp_p09",
+    "answer": "The topic titles differ.\n\n**Syllabus** — Organizational measures for protecting personal data within an enterprise [PaDP/Privacy&DP_Mukasheva A.pdf, p. 3]\n\n**Lecture** — Lecture 6. Technical Measures for Protecting Information Systems Containing Personal Data [PaDP/Lecture_PaDP_Lecture_6_2026_6.pdf, p. 1]",
+    "steps": [
+      {
+        "query": "What is the topic of Lecture #6 in the syllabus course calendar?",
+        "scope": "syllabus",
+        "status": "cited",
+        "hits": 5
+      },
+      {
+        "query": "What is the title of Lecture 6 on the first slide of the lecture file?",
+        "scope": "lecture",
+        "status": "cited",
+        "hits": 5
+      }
+    ],
+    "evidence": [
+      {
+        "id": 1,
+        "quote": "Lecture #6. Organizational measures for protecting personal data within an enterprise",
+        "answer": "Organizational measures for protecting personal data within an enterprise",
+        "citation": "[PaDP/Privacy&DP_Mukasheva A.pdf, p. 3]",
+        "scope": "syllabus"
+      },
+      {
+        "id": 2,
+        "quote": "Lecture 6. Technical Measures for Protecting Information Systems Containing Personal Data",
+        "answer": "Lecture 6. Technical Measures for Protecting Information Systems Containing Personal Data",
+        "citation": "[PaDP/Lecture_PaDP_Lecture_6_2026_6.pdf, p. 1]",
+        "scope": "lecture"
+      }
+    ],
+    "latency_s": 5.97,
+    "sources": [
+      "PaDP/Privacy&DP_Mukasheva A.pdf:3",
+      "PaDP/Lecture_PaDP_Lecture_6_2026_6.pdf:1",
+      "PaDP/Privacy&DP_Mukasheva A.pdf:2",
+      "PaDP/Lecture_PaDP_Lecture_6_2026_6.pdf:11",
+      "PaDP/Privacy&DP_Mukasheva A.pdf:1",
+      "PaDP/Lecture_PaDP_Lecture_6_2026_6.pdf:21",
+      "PaDP/Privacy&DP_Mukasheva A.pdf:5",
+      "PaDP/Lecture_PaDP_Lecture_6_2026_6.pdf:18",
+      "PaDP/Privacy&DP_Mukasheva A.pdf:2",
+      "PaDP/Lecture_PaDP_Lecture_11_2026.pdf:6"
+    ]
+  }
+]

@@ -1,0 +1,201 @@
+id,course,question,reference_answer,source_file,source_page,type
+q01,CSE2378,How many credits and class hours does CSE2378 carry?,3 credits and 45 class hours.,CSE2378_syllabus.pdf,1,factual
+q02,CSE2378,Сколько недель длится курс по силлабусу?,15 недель.,CSE2378_syllabus.pdf,1,factual
+q03,CSE2378,Who wrote the book listed under Literature and what is its title?,"Robert Nystrom, Game Programming Patterns.",CSE2378_syllabus.pdf,2,factual
+q04,CSE2378,Сколько баллов дают за реализацию Observer и на какой неделе она стоит в плане практики?,3 балла на третьей неделе.,CSE2378_syllabus.pdf,2,factual
+q05,CSE2378,What percentage is allocated to all assignments together?,36%.,CSE2378_syllabus.pdf,2,factual
+q06,CSE2378,На какой неделе запланирована реализация Type Object?,На седьмой неделе.,CSE2378_syllabus.pdf,2,factual
+q07,CSE2378,In which weeks do the midterm and endterm take place?,Midterm in week 8 and endterm in week 15.,CSE2378_syllabus.pdf,4,factual
+q08,CSE2378,Какой вес имеет каждый из тестов Midterm и Endterm по отдельности?,По 12% каждый.,CSE2378_syllabus.pdf,4,factual
+q09,CSE2378,What is the maximum score for each of the two intermediate attestations?,30 points each.,CSE2378_syllabus.pdf,4,factual
+q10,CSE2378,Сколько длится финальный экзамен и сколько минут выделено на тест?,"180 минут, из них 60 минут на тест.",CSE2378_syllabus.pdf,5,factual
+q11,CSE2378,What is the maximum number of points on the final exam?,40 points.,CSE2378_syllabus.pdf,5,factual
+q12,CSE2378,"Что произойдёт, если пропустить больше 30% занятий?",Студент получит F (Fail).,CSE2378_syllabus.pdf,5,policy
+q13,CSE2378,Can a student with exactly 29.4 points across both attestations sit the final?,No. A score of 29.4 or less prevents admission and results in an F for the course.,CSE2378_syllabus.pdf,5,policy
+q14,CSE2378,При каком результате на финальном экзамене ставят F независимо от баллов за аттестации?,"При 9,4 балла или меньше.",CSE2378_syllabus.pdf,5,policy
+q15,CSE2378,What must students disclose when they use AI for coursework?,Name the AI tools used and briefly describe their contribution.,CSE2378_syllabus.pdf,5,policy
+q16,CSE2378,Какому диапазону процентов соответствует оценка B+?,85–89%.,CSE2378_syllabus.pdf,6,factual
+q17,CSE2378,How does the introduction describe good design in terms of making changes?,Changes fit naturally into the existing program with minimal disruption to other code.,lecture_01.pdf,2,definition
+q18,CSE2378,Что означает выражение «овеществлённый вызов метода» в паттерне Command?,Вызов метода представлен как объект.,lecture_02.pdf,1,definition
+q19,CSE2378,What does Observer let the sender do without knowing its listeners?,Announce an event without needing to know who receives the notification.,lecture_03.pdf,2,definition
+q20,CSE2378,Какие две гарантии даёт Singleton по определению из лекции?,Единственный экземпляр класса и глобальная точка доступа к нему.,lecture_04.pdf,1,definition
+q21,CSE2378,How many states can the lecture’s finite state machine occupy at once?,Exactly one.,lecture_04_2.pdf,5,definition
+q22,CSE2378,От каких двух факторов Game Loop отделяет ход игрового времени?,От пользовательского ввода и скорости процессора.,lecture_05_2.pdf,1,definition
+q23,CSE2378,How does Update Method simulate independent objects?,Each object processes one frame of its behavior at a time.,lecture_05_3.pdf,1,definition
+q24,CSE2378,Как Type Object позволяет создавать новые типы в рамках одного класса?,Каждый экземпляр этого класса представляет отдельный тип объекта.,lecture_07.pdf,1,definition
+q25,CSE2378,What coupling does Component avoid within a single entity?,It lets the entity span multiple domains without coupling those domains to one another.,lecture_08.pdf,1,definition
+q26,CSE2378,Какие два момента разделяет Event Queue?,Момент отправки сообщения или события и момент его обработки.,lecture_09.pdf,1,definition
+q27,CSE2378,How does Service Locator expose a service to its clients?,Through a global access point that hides the concrete implementation class.,lecture_09_2.pdf,1,definition
+q28,CSE2378,Как Dirty Flag помогает избегать ненужной работы?,"Откладывает вычисление до момента, когда результат понадобится.",lecture_11.pdf,1,definition
+q29,CSE2378,"In the basic loop, what comes between checking controls and drawing the next frame?",The update step advances the simulation.,lecture_05_2.pdf,3,paraphrase
+q30,CSE2378,Почему медленный наблюдатель может задержать продолжение работы отправителя?,"Уведомления синхронные, отправитель ждёт завершения вызовов наблюдателей.",lecture_03.pdf,7,paraphrase
+q31,CSE2378,When should the renderer switch buffers to avoid a torn image?,"At the end of a display refresh, once the new scene is drawn.",lecture_05.pdf,4,paraphrase
+q32,CSE2378,"Как организовать хранение игровых объектов, чтобы быстро искать их по местоположению?","Использовать Spatial Partition, организуя данные по позициям объектов.",lecture_13.pdf,1,paraphrase
+q33,CSE2378,"Instead of a collection of Boolean flags, what field tracks the heroine’s current condition in the revised code?",One state_ field of the State enum type.,lecture_04_2.pdf,6,paraphrase
+q34,CSE2378,Чем студент занимается в оставшееся после теста время на финале?,Защищает групповой проект.,CSE2378_syllabus.pdf,5,paraphrase
+q35,CSE2378,Which pattern is practiced in week 13 and how does it avoid individual allocations?,Object Pool reuses objects from a fixed pool instead of allocating and freeing each separately.,CSE2378_syllabus.pdf;lecture_12.pdf,2;1,multi-hop
+q36,CSE2378,Как называется задание на 11-й неделе и какое свойство процессора использует этот подход?,Data locality. Организация данных ускоряет доступ к памяти за счёт кэша процессора.,CSE2378_syllabus.pdf;lecture_10.pdf,2;1,multi-hop
+q37,CSE2378,How does notification timing in the synchronous Observer implementation differ from Event Queue?,Observer calls listeners directly and waits for them. Event Queue separates sending from processing.,lecture_03.pdf;lecture_09.pdf,7;1,multi-hop
+q38,CSE2378,Какой паттерн реализуют на 14-й неделе и какую простейшую структуру показывает соответствующая лекция?,"Spatial Partition, фиксированная сетка.",CSE2378_syllabus.pdf;lecture_13.pdf,2;3,multi-hop
+q39,CSE2378,What is the ISBN of the textbook edition required for CSE2378?,The course materials do not contain the answer.,,,unanswerable
+q40,CSE2378,Какой точный адрес Zoom-ссылки для защиты группового проекта?,The course materials do not contain the answer.,,,unanswerable
+csm_q01,CSM,Какой семестр и год указаны на титульном листе силлабуса CSM?,Осенний семестр 2024 года.,Mukasheva_Assel_Cyber Security Management.pdf,1,factual
+csm_q02,CSM,When and where does the CSM syllabus schedule regular classes?,Saturday from 14:00 to 17:00 in office 228.,Mukasheva_Assel_Cyber Security Management.pdf,1,factual
+csm_q03,CSM,В какой день и в каком кабинете проходят консультации по CSM?,Во вторник в кабинете 275.,Mukasheva_Assel_Cyber Security Management.pdf,1,factual
+csm_q04,CSM,How many class hours and credits does Cyber Security Management have?,45 class hours and 3 credits.,Mukasheva_Assel_Cyber Security Management.pdf,1,factual
+csm_q05,CSM,Для какой деятельности используются знания CSM согласно Course Post Requisites?,Для написания научных работ и проведения экспериментов.,Mukasheva_Assel_Cyber Security Management.pdf,2,factual
+csm_q06,CSM,"In the CSM Course assessment criteria table on page 2, what weights are assigned to SIS and TSIS?",20% each.,Mukasheva_Assel_Cyber Security Management.pdf,2,factual
+csm_q07,CSM,На какой неделе по таблице лабораторных работ CSM сдают модули 3 и 4?,На седьмой неделе.,Mukasheva_Assel_Cyber Security Management.pdf,3,factual
+csm_q08,CSM,What topic is listed for week 15 in the CSM course calendar?,Business Continuity Management.,Mukasheva_Assel_Cyber Security Management.pdf,4,factual
+csm_q09,CSM,Какой вес имеют Midterm и Endterm именно в таблице Course assessment schedule на странице 4 CSM?,По 5% каждый.,Mukasheva_Assel_Cyber Security Management.pdf,4,factual
+csm_q10,CSM,How long is the Cyber Security Management final and what is its maximum score?,100 minutes and 40 points.,Mukasheva_Assel_Cyber Security Management.pdf,5,factual
+csm_q11,CSM,В какие недели проводятся промежуточные аттестации CSM и сколько баллов даёт каждая?,"На 8-й и 15-й неделях, максимум по 30 баллов.",Mukasheva_Assel_Cyber Security Management.pdf,5,factual
+csm_q12,CSM,"According to CSM Lecture 9, how many third-party scripts does a web page load on average at runtime?",More than 30.,Lecture_CSM_9.pdf,2,factual
+csm_q13,CSM,При какой доле пропусков занятий CSM студент получает F?,Более 40%.,Mukasheva_Assel_Cyber Security Management.pdf,5,policy
+csm_q14,CSM,Can a CSM student with exactly 29 points across two attestations take the final?,No. A total of 29 or less means no admission and an F.,Mukasheva_Assel_Cyber Security Management.pdf,5,policy
+csm_q15,CSM,Какой балл на финале CSM гарантирует F независимо от аттестаций?,19 баллов или меньше.,Mukasheva_Assel_Cyber Security Management.pdf,5,policy
+csm_q16,CSM,When does CSM prohibit changes to the project topic and team membership?,After two weeks of training.,Mukasheva_Assel_Cyber Security Management.pdf,5,policy
+csm_q17,CSM,Что защищает информационная безопасность по определению первой лекции CSM?,"Информацию и поддерживающую её инфраструктуру от случайных или намеренных воздействий, способных нанести ущерб.",Lecture_CSM_1_for students.pdf,2,definition
+csm_q18,CSM,What is the central mechanism of social engineering in the CSM lecture?,Deceiving and manipulating people through human interaction.,Lecture_CSM_2 - for students.pdf,2,definition
+csm_q19,CSM,Как DoS влияет на законных пользователей по определению CSM?,Доступ к ресурсам становится невозможным или существенно затрудняется.,Lecture_CSM_5.pdf,2,definition
+csm_q20,CSM,What is authentication in CSM Lecture 11?,Verifying that a subject is who they claim to be after identification.,Lecture_CSM_11.pdf,3,definition
+csm_q21,CSM,Что означает авторизация в лекции CSM об управлении учётными записями?,Предоставление доступа к ресурсу.,Lecture_CSM_11.pdf,4,definition
+csm_q22,CSM,What does network administration mean in CSM Lecture 7?,Managing a network and keeping it operational.,Lecture_CSM_7.pdf,2,definition
+csm_q23,CSM,Какой идентификатор названия беспроводной сети обсуждает лекция CSM о Wi-Fi?,SSID.,Lecture_CSM_8.pdf,3,definition
+csm_q24,CSM,Which three factor categories does CSM use for authentication?,"Knowledge, possession of a device and biometrics.",Lecture_CSM_11.pdf,3,definition
+csm_q25,CSM,Какие три свойства информационных активов указаны на схеме Risk Management Process в CSM?,"Конфиденциальность, целостность и доступность.",Lecture_CSM_12.pdf,3,definition
+csm_q26,CSM,What customer information was PCI DSS developed to protect according to CSM?,Customers’ private credit card data.,Lecture_CSM_13.pdf,3,definition
+csm_q27,CSM,Какие два примера идентификаторов для входа в систему приводит CSM помимо номера паспорта?,"Например, номер телефона и электронная почта.",Lecture_CSM_11.pdf,2,definition
+csm_q28,CSM,How does the CSM risk management lecture define a threat?,A way in which a vulnerability can be exploited to damage an asset.,Lecture_CSM_12.pdf,4,definition
+csm_q29,CSM,Где ещё помимо общего ресурса отдела лекция CSM советует хранить инструкцию на случай аварии?,Локально на компьютерах инженеров.,Lecture_CSM_6.pdf,3,paraphrase
+csm_q30,CSM,"In the CSM door analogy, which access-control stage corresponds to opening the door after turning the key?",Authorization.,Lecture_CSM_11.pdf,4,paraphrase
+csm_q31,CSM,Что происходит с баллами сверх максимума за тестирование по правилам CSM на странице 2?,Превышение начисляется как бонус.,Mukasheva_Assel_Cyber Security Management.pdf,2,paraphrase
+csm_q32,CSM,"In CSM, what equipment access should still work if the user data network goes down?",Independent console access to all network equipment.,Lecture_CSM_6.pdf,3,paraphrase
+csm_q33,CSM,Что пытаются получить с помощью манипуляции жертвой по лекции CSM о социальной инженерии?,Конфиденциальную информацию.,Lecture_CSM_2 - for students.pdf,2,paraphrase
+csm_q34,CSM,What happens in CSM if I arrive late to the final without a valid excuse despite high attestation scores?,An F for the course regardless of attestation scores.,Mukasheva_Assel_Cyber Security Management.pdf,5,paraphrase
+csm_q35,CSM,Совпадает ли тема лекции №10 по календарю CSM с заголовком файла Lecture_CSM_10?,"Нет. В календаре Organizational Security Policies, в файле Penetration Testing.",Mukasheva_Assel_Cyber Security Management.pdf;Lecture_CSM_10.pdf,4;1,multi-hop
+csm_q36,CSM,Compare CSM lecture 4 in the syllabus calendar with the title of the fourth lecture PDF.,The calendar lists Wireless Network Security. The PDF covers Advanced Cryptography.,Mukasheva_Assel_Cyber Security Management.pdf;Lecture_CSM_4.pdf,3;1,multi-hop
+csm_q37,CSM,Какие темы указаны для лекции №6 в календаре CSM и на титульном слайде её файла?,"В календаре Mobile Device Security, на слайде Network Security Devices, Design, and Technology.",Mukasheva_Assel_Cyber Security Management.pdf;Lecture_CSM_6.pdf,3;1,multi-hop
+csm_q38,CSM,Which CSM week covers vulnerability assessment in the calendar and what payment industry standard does the lecture cite?,Week 14. The lecture cites PCI DSS.,Mukasheva_Assel_Cyber Security Management.pdf;Lecture_CSM_13.pdf,4;3,multi-hop
+csm_q39,CSM,Какой точный номер аудитории выделен для пересдачи финального экзамена CSM?,The course materials do not contain the answer.,,,unanswerable
+csm_q40,CSM,What is the official URL of the CSM course discussion forum?,The course materials do not contain the answer.,,,unanswerable
+padp_q01,PaDP,Which academic term is printed on the Privacy and Data Protection syllabus?,Fall 2026.,Privacy&DP_Mukasheva A.pdf,1,factual
+padp_q02,PaDP,"В какой день, в какое время и где проводятся занятия PaDP?",В понедельник с 19:00 до 22:00 в кабинете 367.,Privacy&DP_Mukasheva A.pdf,1,factual
+padp_q03,PaDP,When and where are PaDP office hours?,Tuesday from 16:00 to 18:00 in office 275.,Privacy&DP_Mukasheva A.pdf,1,factual
+padp_q04,PaDP,Сколько недель и аудиторных часов предусмотрено в PaDP?,15 недель и 45 аудиторных часов.,Privacy&DP_Mukasheva A.pdf,1,factual
+padp_q05,PaDP,Which edition of R. Anderson’s Security Engineering is listed in PaDP?,The second edition.,Privacy&DP_Mukasheva A.pdf,2,factual
+padp_q06,PaDP,Какую долю оценки PaDP даёт самостоятельная работа SIS?,40%.,Privacy&DP_Mukasheva A.pdf,2,factual
+padp_q07,PaDP,How much are the PaDP midterm and endterm worth individually?,10% each.,Privacy&DP_Mukasheva A.pdf,2,factual
+padp_q08,PaDP,Сколько процентов оценки PaDP отведено на посещаемость и активность?,0%.,Privacy&DP_Mukasheva A.pdf,2,factual
+padp_q09,PaDP,How long is the Privacy and Data Protection final and how many points is it worth?,180 minutes and up to 40 points.,Privacy&DP_Mukasheva A.pdf,4,factual
+padp_q10,PaDP,Какой теме посвящена лекция №13 по календарю PaDP?,Международной и трансграничной передаче данных.,Privacy&DP_Mukasheva A.pdf,4,factual
+padp_q11,PaDP,How many articles does the PaDP overview slide list for the GDPR?,99 articles.,Lecture_PaDP_Lecture_3_2026.pdf,4,factual
+padp_q12,PaDP,Кто ввёл термин «Брюссельский эффект» согласно лекции PaDP?,Профессор Ану Брэдфорд из Колумбийского университета.,Lecture_PaDP_Lecture_3_2026.pdf,5,factual
+padp_q13,PaDP,What absence threshold results in an F in Privacy and Data Protection?,Missing more than 30% of lessons.,Privacy&DP_Mukasheva A.pdf,5,policy
+padp_q14,PaDP,"Допустят ли студента PaDP к финалу при сумме 29,4 балла за две аттестации?","Нет. При 29,4 балла или меньше ставится F за курс.",Privacy&DP_Mukasheva A.pdf,5,policy
+padp_q15,PaDP,What final exam score triggers an F in PaDP regardless of the two attestations?,9.4 points or less.,Privacy&DP_Mukasheva A.pdf,5,policy
+padp_q16,PaDP,Что нужно подготовить к экзамену PaDP для защиты проекта?,"Печатную версию проекта, презентацию и программную реализацию.",Privacy&DP_Mukasheva A.pdf,5,policy
+padp_q17,PaDP,How does PaDP distinguish an assessment from an audit?,"An assessment may be an informal internal check. An audit is systematic, independent, documented and based on evidence and criteria.",Lecture_PaDP_Lecture_10_2026.pdf,3,definition
+padp_q18,PaDP,Чем событие безопасности отличается от инцидента по лекции PaDP?,"Событие — любое зарегистрированное действие. Инцидент угрожает конфиденциальности, целостности или доступности.",Lecture_PaDP_Lecture_11_2026.pdf,3,definition
+padp_q19,PaDP,What qualifies as a personal data breach in PaDP Lecture 11?,"An incident causing loss, alteration, disclosure or unauthorized access to personal data.",Lecture_PaDP_Lecture_11_2026.pdf,3,definition
+padp_q20,PaDP,Что означает принцип минимальных привилегий в PaDP?,"Человеку дают только тот доступ, который нужен для работы.",Lecture_PaDP_Lecture_6_2026_6.pdf,7,definition
+padp_q21,PaDP,"In the PaDP access control lecture, how does RBAC assign permissions?",Permissions are assigned to roles rather than directly to individuals.,Lecture_PaDP_Lecture_6_2026_6.pdf,7,definition
+padp_q22,PaDP,Как лекция PaDP различает открытый текст и шифротекст?,"Открытый текст — исходное читаемое сообщение, шифротекст — его зашифрованная форма.",Lecture_PaDP_Lecture_8_2026.pdf,5,definition
+padp_q23,PaDP,Which four classification factors are named in PaDP Lecture 5?,"Data type, volume, impact and threats.",Lecture_PaDP_Lecture_5_2026.pdf,5,definition
+padp_q24,PaDP,Почему косвенные идентификаторы в PaDP рассматривают в совокупности?,"Вместе они могут указать на человека, даже если по отдельности его не идентифицируют.",Lecture_PaDP_Lecture_9_2026.pdf,4,definition
+padp_q25,PaDP,How do asset and threat differ in the PaDP risk model?,An asset is what we protect. A threat is something that can cause harm.,Lecture_PaDP_Lecture_11_2026.pdf,4,definition
+padp_q26,PaDP,Что такое аудит второй стороны в примере PaDP с банком?,Банк как клиент проверяет облачного провайдера на основании договора.,Lecture_PaDP_Lecture_10_2026.pdf,4,definition
+padp_q27,PaDP,What does retaining a risk mean in PaDP Lecture 11?,The risk owner consciously accepts the risk and records the decision.,Lecture_PaDP_Lecture_11_2026.pdf,7,definition
+padp_q28,PaDP,Какие четыре сферы выделяет обзор специальной защиты данных в PaDP?,"Трудовые отношения, финансы, здравоохранение и коммуникации.",Lecture_PaDP_Lecture_12_2026.pdf,3,definition
+padp_q29,PaDP,How should a correction propagate through a data model according to PaDP Lecture 4?,One correction should be reflected in all copies of the data.,Lecture_PaDP_Lecture_4_2026.pdf,5,paraphrase
+padp_q30,PaDP,"Почему курс PaDP разделяет роли владельца и оператора, если их может совмещать одна организация?",При передаче ИТ-функций на аутсорсинг эти роли могут выполнять разные компании.,Lecture_PaDP_Lecture_2_2026.pdf,7,paraphrase
+padp_q31,PaDP,"In the PaDP hospital example, what can the accountant do with payment data and diagnoses?",The accountant can read and write payment data and has no access to diagnoses.,Lecture_PaDP_Lecture_6_2026_6.pdf,7,paraphrase
+padp_q32,PaDP,"Какой пример из PaDP показывает, что по покупкам можно вывести чувствительную информацию?","Модель Target предположила беременность по покупкам, включая крем без отдушки.",Lecture_PaDP_Lecture_12_2026.pdf,4,paraphrase
+padp_q33,PaDP,"In PaDP, which risk response is illustrated by deciding not to collect unnecessary ID scans?",Risk avoidance.,Lecture_PaDP_Lecture_11_2026.pdf,7,paraphrase
+padp_q34,PaDP,Куда и не позднее какой недели нужно отправить электронный проект и презентацию по PaDP?,В MS Teams не позднее 15-й недели.,Privacy&DP_Mukasheva A.pdf,5,paraphrase
+padp_q35,PaDP,"Which PaDP lecture number covers information security audits in the calendar, and what two things does an audit compare?",Lecture 10. It compares the criteria describing what should be with evidence of what actually is.,Privacy&DP_Mukasheva A.pdf;Lecture_PaDP_Lecture_10_2026.pdf,3;3,multi-hop
+padp_q36,PaDP,Какой номер в календаре PaDP отведён криптографическим методам и какая фраза служит примером открытого текста на слайде Basic Terms?,Лекция №8. Пример — «Meet at 10:00».,Privacy&DP_Mukasheva A.pdf;Lecture_PaDP_Lecture_8_2026.pdf,3;5,multi-hop
+padp_q37,PaDP,"Which two business assets besides intellectual property does the PaDP introduction list, and what does the risk lecture call something that could harm them?",Customer data and trade secrets. A potential cause of harm is a threat.,Lecture_PaDP_Lecture_1_2026.pdf;Lecture_PaDP_Lecture_11_2026.pdf,3;4,multi-hop
+padp_q38,PaDP,"Какой источник риска указан для приложения кофейни в PaDP и когда, согласно лекции о доступе, при увольнении сотрудника отзывают права?",Сотрудник. Права отзывают в день увольнения.,Lecture_PaDP_Lecture_5_2026.pdf;Lecture_PaDP_Lecture_6_2026_6.pdf,5;7,multi-hop
+padp_q39,PaDP,What is the exact file naming convention for PaDP project uploads to Teams?,The course materials do not contain the answer.,,,unanswerable
+padp_q40,PaDP,Сколько слайдов обязательно должно быть в презентации проекта PaDP?,The course materials do not contain the answer.,,,unanswerable
+nlp_q01,NLP,В каком семестре и году проходит NLP согласно силлабусу?,Осенний семестр 2026 года.,Syllabus_NLP&PRM_Bakiyev B.pdf,1,factual
+nlp_q02,NLP,Who is named as the instructor in the NLP syllabus?,Bakhyt Bakiyev.,Syllabus_NLP&PRM_Bakiyev B.pdf,1,factual
+nlp_q03,NLP,Сколько баллов даёт каждый из трёх компонентов оценки NLP по таблице Course Assessment Criteria?,"Midterm — 30, Endterm — 30, финальный экзамен — 40.",Syllabus_NLP&PRM_Bakiyev B.pdf,2,factual
+nlp_q04,NLP,In which weeks are the NLP intermediate attestations scheduled?,Weeks 8 and 15.,Syllabus_NLP&PRM_Bakiyev B.pdf,6,factual
+nlp_q05,NLP,Сколько студентов выполняют один финальный проект по NLP?,Два студента.,Syllabus_NLP&PRM_Bakiyev B.pdf,6,factual
+nlp_q06,NLP,What format and usual page count does the NLP project report require?,"IEEE conference paper format, normally 4–6 pages excluding references.",Syllabus_NLP&PRM_Bakiyev B.pdf,6,factual
+nlp_q07,NLP,Сколько баллов в рекомендуемой рубрике NLP отводится на индивидуальную устную защиту и понимание своего вклада?,25 баллов.,Syllabus_NLP&PRM_Bakiyev B.pdf,6,factual
+nlp_q08,NLP,What files must an NLP project team submit besides the paper and presentation slides?,Source code or notebooks and the datasets used.,Syllabus_NLP&PRM_Bakiyev B.pdf,6,factual
+nlp_q09,NLP,В какую неделю запланированы презентации и индивидуальные защиты итоговых проектов NLP?,На 15-й неделе.,Syllabus_NLP&PRM_Bakiyev B.pdf,6,factual
+nlp_q10,NLP,How long does the NLP grading policy allow for a test-based final exam?,180 minutes.,Syllabus_NLP&PRM_Bakiyev B.pdf,6,factual
+nlp_q11,NLP,"В примере NLP с 150 выбранными позициями BERT сколько заменяют маской, сколько случайным токеном и сколько оставляют без изменений?","120 масок, 15 случайных замен и 15 без изменений.",Lecture9_Transformer_BERT.pdf,10,factual
+nlp_q12,NLP,How many numbers does the NLP sentence embedding lab model return for both sample sentences?,384 for either sentence.,Lecture10_Sentence_BERT.pdf,5,factual
+nlp_q13,NLP,Какой уровень использования генеративного ИИ прямо указан для курса NLP в абзаце This course follows?,"Уровень C, AI-Assisted Use.",Syllabus_NLP&PRM_Bakiyev B.pdf,7,policy
+nlp_q14,NLP,What must NLP students disclose when they use permitted AI assistance?,Which AI tools they used and a brief description of how the tools contributed.,Syllabus_NLP&PRM_Bakiyev B.pdf,7,policy
+nlp_q15,NLP,Можно ли на NLP ограничиться общей защитой оцениваемых SIS и практических заданий?,Нет. Каждое такое задание нужно защитить индивидуально.,Syllabus_NLP&PRM_Bakiyev B.pdf,2,policy
+nlp_q16,NLP,Can an NLP student with exactly 29.4 points across both attestations take the final?,No. At 29.4 points or fewer there is no admission and the course grade is F.,Syllabus_NLP&PRM_Bakiyev B.pdf,6,policy
+nlp_q17,NLP,Что понимают под обработкой естественного языка в первой лекции NLP?,"Работу компьютеров с человеческим языком, включая анализ, преобразование, классификацию или генерацию текста.",Lecture1.pdf,3,definition
+nlp_q18,NLP,"In the NLP features and target slide, what do X and y represent?",X is input text or its numeric representation. The target y is the correct answer or label.,Lecture1.pdf,10,definition
+nlp_q19,NLP,Что кодирует бинарное представление слов в примере NLP с CountVectorizer?,"Наличие слова обозначается единицей, отсутствие — нулём независимо от числа повторов.",Lecture3.pdf,10,definition
+nlp_q20,NLP,What does a context window determine in NLP Lecture 5?,Which nearby words count as neighbors of the center word.,Lecture5.pdf,5,definition
+nlp_q21,NLP,Что обозначают x_t и h_(t−1) в формуле RNN из лекции NLP?,Текущий входной вектор и скрытое состояние предыдущего шага.,Lecture7.pdf,3,definition
+nlp_q22,NLP,What does the LSTM forget gate control in the NLP sequence models lecture?,The fraction of the previous cell memory to retain.,Lecture7.pdf,7,definition
+nlp_q23,NLP,Какую пользу нескольких голов внимания иллюстрирует лекция NLP о Transformer?,"Разные головы могут параллельно учитывать разные связи, например синтаксические и смысловые.",Lecture8_Attention & Transformer Architecture.pdf,7,definition
+nlp_q24,NLP,How does the NLP BERT lecture distinguish a token ID from an embedding?,An ID is a single number. An embedding is a vector of numbers.,Lecture9_Transformer_BERT.pdf,3,definition
+nlp_q25,NLP,Что означает префикс ## в примере WordPiece из курса NLP?,Часть токена продолжает уже начатое слово.,Lecture9_Transformer_BERT.pdf,5,definition
+nlp_q26,NLP,How does mean pooling form a sentence vector in the NLP Sentence-BERT lecture?,Average each coordinate across token vectors while ignoring padding positions.,Lecture10_Sentence_BERT.pdf,7,definition
+nlp_q27,NLP,Какие позиции доступны декодеру при маскированном внимании в лекции NLP?,"Текущий и предыдущие токены, без будущих токенов.",Lecture11_LLM_and_Generative NLP.pdf,5,definition
+nlp_q28,NLP,"In the NLP RAG pipeline, what happens during augmentation?","Code builds a prompt from the instruction, question and selected text.",Lecture12_RAG.pdf,3,definition
+nlp_q29,NLP,"Почему при поиске в NLP запрос «course book» может плохо совпасть с «textbooks» у BM25, хотя смысл близок?","Лексический поиск опирается на совпадения слов, а семантический сравнивает векторные представления смысла.",Lecture12_RAG.pdf,7,paraphrase
+nlp_q30,NLP,Why can BERT give different vectors to bank near river and bank near loan even with the same token ID in the NLP slide?,"The encoder uses surrounding context, which differs between the two uses of bank.",Lecture9_Transformer_BERT.pdf,3,paraphrase
+nlp_q31,NLP,"Как в примере NLP сделать написание текста единообразным, если в нём разный регистр, пунктуация и лишние пробелы?","Перевести в нижний регистр, убрать пунктуацию и лишние пробелы.",Lecture2.pdf,10,paraphrase
+nlp_q32,NLP,"In the NLP sentence the small cat sleeps well, which neighbors are added when the window around cat grows from 1 to 2?",The words the and well.,Lecture5.pdf,5,paraphrase
+nlp_q33,NLP,"Какой вектор получится в примере NLP при усреднении двух токенов с координатами (1, 3) и (3, 1)?","(2, 2).",Lecture10_Sentence_BERT.pdf,7,paraphrase
+nlp_q34,NLP,"Which component actually writes the final response in the NLP retrieval example, and which model illustrates it?","The generative LLM writes the answer, illustrated by Qwen3.",Lecture12_RAG.pdf,3,paraphrase
+nlp_q35,NLP,На какой неделе по календарю NLP изучают нормализацию и во что в примере лекции превращается фраза The STUDENTS are studying NLP!!!?,На неделе 2. Результат — the students are studying nlp.,Syllabus_NLP&PRM_Bakiyev B.pdf;Lecture2.pdf,4;10,multi-hop
+nlp_q36,NLP,Which week introduces Word2Vec in the NLP calendar and which word is at the center of the lecture’s context window example?,Week 5. The center word is cat.,Syllabus_NLP&PRM_Bakiyev B.pdf;Lecture5.pdf,4;5,multi-hop
+nlp_q37,NLP,Сколько токенов с маркерами даёт BERT для I love NLP. и какие позиции следует пропустить при mean pooling в лекции Sentence-BERT?,Семь токенов с маркерами. При усреднении пропускают позиции заполнения padding.,Lecture9_Transformer_BERT.pdf;Lecture10_Sentence_BERT.pdf,5;7,multi-hop
+nlp_q38,NLP,What is the size of the sentence vector in the NLP lab and which two semantic retrieval models are listed in the RAG comparison slide?,384 numbers. The slide lists SBERT and E5.,Lecture10_Sentence_BERT.pdf;Lecture12_RAG.pdf,5;7,multi-hop
+nlp_q39,NLP,Какое точное имя файла требует преподаватель NLP для загрузки отчёта финального проекта?,The course materials do not contain the answer.,,,unanswerable
+nlp_q40,NLP,What is the mandatory number of slides for the NLP final project presentation?,The course materials do not contain the answer.,,,unanswerable
+pp1_q01,PP1,Какой семестр и год указаны на первой странице силлабуса PP1?,Осенний семестр 2026 года.,PP1 Syllabus.pdf,1,factual
+pp1_q02,PP1,How many credits is Programming Principles I worth?,4 credits.,PP1 Syllabus.pdf,2,factual
+pp1_q03,PP1,На каких студентов рассчитан курс PP1 по описанию в силлабусе?,На первокурсников без опыта программирования.,PP1 Syllabus.pdf,2,factual
+pp1_q04,PP1,Which programming language and programming style does PP1 emphasize?,C++ and procedure-oriented programming.,PP1 Syllabus.pdf,2,factual
+pp1_q05,PP1,Какой процент итоговой оценки PP1 приходится на квизы вместе?,50%.,PP1 Syllabus.pdf,6,factual
+pp1_q06,PP1,What share of the PP1 course grade comes from laboratory work?,10%.,PP1 Syllabus.pdf,6,factual
+pp1_q07,PP1,Сколько процентов итоговой оценки PP1 составляет финальный экзамен?,40%.,PP1 Syllabus.pdf,6,factual
+pp1_q08,PP1,How often does the PP1 academic policy say quizzes are held?,Every three to four weeks.,PP1 Syllabus.pdf,6,factual
+pp1_q09,PP1,Какие лекции PP1 охватывает Quiz 2 по календарю?,Лекции с первой по пятую.,PP1 Syllabus.pdf,4,factual
+pp1_q10,PP1,Which PP1 lectures are covered by Quiz 3 according to the syllabus calendar?,Lectures 1 through 8.,PP1 Syllabus.pdf,5,factual
+pp1_q11,PP1,Как записано десятичное число 11 в двоичном виде в примере PP1?,1011.,l3-numeric-systems-bits-bitwise-operators.pdf,5,factual
+pp1_q12,PP1,Which city name is used for both direct initialization and constructor syntax in PP1 Lecture 6?,Almaty.,l6-string.pdf,3,factual
+pp1_q13,PP1,Какой уровень использования ИИ указан для PP1 и можно ли пользоваться ИИ на экзаменах?,"Уровень D, AI-Integrated. На экзаменах ИИ запрещён.",PP1 Syllabus.pdf,7,policy
+pp1_q14,PP1,How long does PP1 allow to appeal a quiz result after the quiz?,Within 24 hours.,PP1 Syllabus.pdf,6,policy
+pp1_q15,PP1,"Допустят ли студента PP1 с суммой 29,4 балла за две аттестации к финальному экзамену?","Нет. При 29,4 балла или меньше студент не допускается и получает F за курс.",PP1 Syllabus.pdf,6,policy
+pp1_q16,PP1,What final exam score gives a PP1 student an F regardless of attestation marks?,9.4 points or less.,PP1 Syllabus.pdf,7,policy
+pp1_q17,PP1,Чем различаются char и string в лекции PP1 о типах данных?,"char хранит один символ, string — последовательность символов.",l2-variables-and-data-types.pdf,7,definition
+pp1_q18,PP1,How does continue differ from break in a PP1 loop?,continue skips to the next iteration. break exits the loop.,l2-variables-and-data-types.pdf,9,definition
+pp1_q19,PP1,"Какие основания имеют десятичная, двоичная и шестнадцатеричная системы счисления по лекции PP1?","10, 2 и 16 соответственно.",l3-numeric-systems-bits-bitwise-operators.pdf,3,definition
+pp1_q20,PP1,What does row-major traversal mean for the two indices in the PP1 matrix example?,The column index changes fastest within each row.,l5-two-dimensional-arrays.pdf,5,definition
+pp1_q21,PP1,"Какой размер в объявлении двумерного массива PP1 обозначает строки, а какой — столбцы?","Первый размер задаёт строки, второй — столбцы.",l5-two-dimensional-arrays.pdf,4,definition
+pp1_q22,PP1,What do size() and length() report for a string in PP1 and what kind of integer do they return?,Both report the number of characters and return an unsigned integer type.,l6-string.pdf,4,definition
+pp1_q23,PP1,Что обозначает string::npos при поиске подстроки в PP1?,Совпадение не найдено.,l6-string.pdf,9,definition
+pp1_q24,PP1,"What do the two arguments of substr(pos, len) specify in PP1?",The starting position and the number of characters to extract.,l6-string.pdf,9,definition
+pp1_q25,PP1,Чем объявление функции отличается от её определения в PP1?,"Объявление сообщает сигнатуру без тела, определение содержит тело функции.",l7-functions.pdf,6,definition
+pp1_q26,PP1,When does PP1 recommend a void function instead of a value-returning one?,When the function performs an action and returns no value to the caller.,l7-functions.pdf,8,definition
+pp1_q27,PP1,"Какая переменная в примере addToTotal из PP1 глобальная, а какая локальная и исчезает после вызова?","total — глобальная, doubled — локальная.",l7-functions.pdf,9,definition
+pp1_q28,PP1,What kind of input and output do the PP1 character checks isalpha and isdigit use?,Each checks one character and returns a true or false result.,l7-functions.pdf,3,definition
+pp1_q29,PP1,"Какие числа выведет цикл PP1 от 1 до 10, если чётные числа пропускаются, а при нечётном числе больше 7 цикл прекращается?","1, 3, 5 и 7.",l2-variables-and-data-types.pdf,9,paraphrase
+pp1_q30,PP1,"In the PP1 bit shift example, what do you get by shifting 5 one bit left and separately one bit right?",10 for the left shift and 2 for the right shift.,l3-numeric-systems-bits-bitwise-operators.pdf,7,paraphrase
+pp1_q31,PP1,Как в примере PP1 определить индексы элементов главной диагонали квадратной матрицы для суммирования?,"Использовать одинаковый индекс строки и столбца, то есть grid[i][i].",l5-two-dimensional-arrays.pdf,6,paraphrase
+pp1_q32,PP1,"Why might getline read an empty line immediately after cin >> x in PP1, and what fix does the slide suggest?",A leftover newline is still in the input buffer. Use cin.ignore() between the two reads.,l6-string.pdf,9,paraphrase
+pp1_q33,PP1,Как в PP1 создать строку из пяти звёздочек сразу через конструктор?,"string stars(5, '*');",l6-string.pdf,3,paraphrase
+pp1_q34,PP1,"If both arguments are whole numbers in the PP1 math slide, what return type should I still expect from pow?",double.,l2-variables-and-data-types.pdf,6,paraphrase
+pp1_q35,PP1,Какой номер лабораторной работы PP1 соответствует теме String и какой метод в лекции извлекает часть строки по позиции и длине?,"Лабораторная №6. Метод substr(pos, len).",PP1 Syllabus.pdf;l6-string.pdf,4;9,multi-hop
+pp1_q36,PP1,Which PP1 lecture number covers Functions in the syllabus and which header supplies the character classification functions in its recap?,Lecture 7. The header is <cctype>.,PP1 Syllabus.pdf;l7-functions.pdf,4;3,multi-hop
+pp1_q37,PP1,Какой заголовочный файл нужен для string по лекции PP1 о типах данных и какой символ вернёт back() для строки KBTU из лекции о строках?,Заголовок <string> и символ U.,l2-variables-and-data-types.pdf;l6-string.pdf,7;7,multi-hop
+pp1_q38,PP1,Which two array algorithms appear together in PP1 Lecture 5 and which header is listed for them in the Functions recap?,"sort and reverse, from <algorithm>.",l5-two-dimensional-arrays.pdf;l7-functions.pdf,7;3,multi-hop
+pp1_q39,PP1,Какую точную версию компилятора GCC требует преподаватель PP1 для второго квиза?,The course materials do not contain the answer.,,,unanswerable
+pp1_q40,PP1,What is the required filename for the PP1 lab 6 submission?,The course materials do not contain the answer.,,,unanswerable

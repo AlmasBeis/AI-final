@@ -1,0 +1,5 @@
+file,split,language,victim,killer,suspects,reveal
+lighthouse_en.txt,tuning,en,Walter Pell,Edmund Vane,Simon Pell;Hugh Marrow;Agnes Tully;Edmund Vane,She turned to the naturalist.
+orchard_en.txt,held-out,en,Margaret Holloway,Clara Finch,Lionel Holloway;Clara Finch;Rupert Stroud;Peter Ashe,Bracken called the guests together.
+dacha_ru.txt,tuning,ru,Аркадий Ветров,Денис Лапин,Игорь Ветров;Денис Лапин;Тамара Зорина;Вера Кузьмина,"«Теперь я знаю, кто вчера"
+theatre_ru.txt,held-out,ru,Елена Барская,Виктор Орлов,Глеб Нестеров;Семён Дьяков;Кира Соболева;Виктор Орлов,"Он повернулся к директору."

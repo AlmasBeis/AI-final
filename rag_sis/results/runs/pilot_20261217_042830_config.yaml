@@ -1,0 +1,42 @@
+# All experiment settings live here. Freeze this file (git tag) after the Week 11 pilot.
+
+paths:
+  raw_dir: data/raw                       # data/raw/<COURSE_CODE>/<file>.pdf|.docx
+  pages_file: data/processed/pages.jsonl
+  chunks_file: data/processed/chunks_{chunk_size}.jsonl
+  chroma_dir: data/chroma
+  questions_file: data/eval/questions.csv
+  pilot_file: data/eval/pilot.csv
+  runs_dir: results/runs
+  app_log: results/app_log.csv
+
+ingest:
+  min_chars_per_page: 50        # try OCR below this threshold, then filter after cleaning
+  ocr_language: eng             # use eng+rus for mixed-language scans
+  ocr_dpi: 250
+  header_footer_ratio: 0.5      # a line on more than 50% of a file's pages counts as header/footer
+
+chunking:
+  chunk_size: 400               # tokens (embedding model tokenizer); pilot compares 300 / 400 / 500
+  chunk_overlap: 60
+
+embedding:
+  model: intfloat/multilingual-e5-small   # rebuild chunks and index after changing model
+  device: auto                           # CUDA, Apple Silicon, then CPU
+  batch_size: 16
+
+retrieval:
+  method: rerank                 # dense, bm25, hybrid or rerank
+  top_k: 5
+  reranker:
+    model: cross-encoder/mmarco-mMiniLMv2-L12-H384-v1
+    candidates: 20
+    batch_size: 8
+
+llm:
+  model: qwen3:4b-instruct
+  host: http://127.0.0.1:11434
+  temperature: 0
+  seed: 42
+  num_ctx: 4096                 # enough for 5 chunks x 400 tokens + prompt
+  timeout: 300

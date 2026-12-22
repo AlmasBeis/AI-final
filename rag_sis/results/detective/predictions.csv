@@ -1,0 +1,9 @@
+file,split,read_before_solution,killer,predicted,killer_place,top1,top2,most_mentioned_top1,random_top1,suspects,latency_s
+lighthouse_en.txt,tuning,50.0,Edmund Vane,Agnes Tully,2,False,True,False,0.25,Agnes Tully 42; Dr. Edmund Vane 30; Simon Pell 27; Hugh Marrow 2,76.55
+lighthouse_en.txt,tuning,100.0,Edmund Vane,Dr. Edmund Vane,1,True,True,False,0.25,Dr. Edmund Vane 51; Agnes Tully 22; Simon Pell 16; Hugh Marrow 11,80.7
+orchard_en.txt,held-out,50.0,Clara Finch,Peter Ashe,3,False,False,False,0.25,Peter Ashe 74; Lionel Holloway 10; Miss Clara Finch 8; Major Rupert Stroud 7,93.48
+orchard_en.txt,held-out,100.0,Clara Finch,Peter Ashe,2,False,True,False,0.25,Peter Ashe 51; Miss Clara Finch 22; Lionel Holloway 16; Major Rupert Stroud 11,119.74
+dacha_ru.txt,tuning,50.0,Денис Лапин,Вера Кузьмина,3,False,False,False,0.25,Вера Кузьмина 50; Игорь Ветров 39; Денис Лапин 6; Тамара Павловна Зорина 6,139.46
+dacha_ru.txt,tuning,100.0,Денис Лапин,Игорь Ветров,3,False,False,False,0.25,Игорь Ветров 34; Вера Кузьмина 32; Денис Лапин 23; Тамара Павловна Зорина 11,140.92
+theatre_ru.txt,held-out,50.0,Виктор Орлов,Глеб Нестеров,0,False,False,False,0.25,Глеб Нестеров 54; Семён Дьяков 45; Кира Соболева 1,105.83
+theatre_ru.txt,held-out,100.0,Виктор Орлов,Семён Дьяков,3,False,False,False,0.25,Семён Дьяков 57; Глеб Нестеров 24; Виктор Орлов 18; Кира Соболева 2,189.0

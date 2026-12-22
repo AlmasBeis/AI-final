@@ -1,0 +1,379 @@
+{
+  "without_text": "The murderer in *The Hound of the Baskervilles* is Stapleton. He is the true heir to the Baskerville estate and uses the hound as a deception to scare and eliminate those who threaten his secret plans.",
+  "predictions": [
+    {
+      "read_percent": 35.0,
+      "victim": "Hugo Baskerville",
+      "crime": "Hugo Baskerville was attacked and killed by a large black hound on the moor.",
+      "reasoning": "Barrymore lied about footprints, contradicting Holmes' evidence. The man on the tor claims hound stealth, a detail only a witness could know. Dr. Mortimer's alibi is unverified and contradicts known facts. The waiter lied about boot inquiry and appears agitated. Sir Henry has no motive or alibi and downplays threat.",
+      "ranking": [
+        {
+          "name": "Barrymore",
+          "role": "Discovered the body; lied about no traces on the ground",
+          "analysis": "Barrymore was at the hall, discovered the body, and lied about footprints.",
+          "motive": "Received 500 pounds from Sir Charles's will; financial incentive.",
+          "alibi": "He is in charge of the Hall.",
+          "alibi_confirmed": false,
+          "lie": "He said no traces on the ground; Holmes found fresh footprints.",
+          "clues": [
+            {
+              "quote": "I did—some little distance off, but fresh and clear.",
+              "meaning": "Barrymore claimed no traces, but Holmes found fresh footprints.",
+              "points": "guilty",
+              "position": "11%"
+            }
+          ],
+          "share": 32,
+          "reason": "Lied about no footprints; Holmes found fresh ones; contradicts evidence."
+        },
+        {
+          "name": "The man on the tor",
+          "role": "Saw the hound; may have witnessed or caused the event",
+          "analysis": "The suspect is a known violent convict. No direct evidence confirms his presence or actions on the moor.",
+          "motive": "He is a violent criminal who may have a desire to harm or intimidate.",
+          "alibi": "Selden, the Notting Hill murderer.",
+          "alibi_confirmed": false,
+          "lie": "-",
+          "clues": [
+            {
+              "quote": "So wily was he that he had not trusted himself upon foot",
+              "meaning": "He had the advantage of being able to follow and escape unnoticed.",
+              "points": "guilty",
+              "position": "22%"
+            },
+            {
+              "quote": "This is a man that would stick at nothing.",
+              "meaning": "He is a dangerous, violent convict with a history of brutality.",
+              "points": "guilty",
+              "position": "32%"
+            }
+          ],
+          "share": 27,
+          "reason": "Mentioned hound's stealth; no proof he saw or acted; detail only murderer could know."
+        },
+        {
+          "name": "Dr. Mortimer",
+          "role": "Received a warning letter; may be connected to the message",
+          "analysis": "Dr. Mortimer claims to have been in Canada farming; no record confirms this.",
+          "motive": "He may want to protect the family's reputation from supernatural claims.",
+          "alibi": "He was farming in Canada.",
+          "alibi_confirmed": false,
+          "lie": "He says he had no prior knowledge of Baskerville Hall.",
+          "clues": [
+            {
+              "quote": "There he sat, with his tweed suit and his American accent, in the corner of a prosaic railway-carriage",
+              "meaning": "He describes the moor as a place of deep heritage and pride.",
+              "points": "innocent",
+              "position": "31%"
+            }
+          ],
+          "share": 20,
+          "reason": "No alibi confirmed; claims ignorance of moor, contradicts known facts."
+        },
+        {
+          "name": "The German waiter",
+          "role": "Inquired about a boot; may have seen something",
+          "analysis": "The waiter claims no knowledge of the boot. He was present when Sir Henry said he lost it. He did not see the boot returned. He has no explanation for the boot's reappearance.",
+          "motive": "The waiter may have wanted to frame Sir Henry or cover up a theft to gain profit.",
+          "alibi": "No, sir; I have made inquiry all over the hotel, but I can hear no word of it.",
+          "alibi_confirmed": false,
+          "lie": "The waiter claims to have made inquiry all over the hotel, but no boot was found.",
+          "clues": [
+            {
+              "quote": "No, sir; I have made inquiry all over the hotel, but I can hear no word of it.",
+              "meaning": "The waiter claims no knowledge of the boot's whereabouts.",
+              "points": "innocent",
+              "position": "24%"
+            },
+            {
+              "quote": "An agitated German waiter had appeared upon the scene.",
+              "meaning": "The waiter is agitated and appears to be under pressure.",
+              "points": "guilty",
+              "position": "24%"
+            }
+          ],
+          "share": 17,
+          "reason": "Agitated; lied about boot inquiry; no alibi or proof of involvement."
+        },
+        {
+          "name": "Sir Henry Baskerville",
+          "role": "Inherits estate; may be targeted by threat",
+          "analysis": "Sir Henry arrived in London, spoke of a letter, and claims no prior experience. No record confirms his presence elsewhere.",
+          "motive": "Inherits estate; may be targeted by threat; no personal motive shown.",
+          "alibi": "I must go. I shall probably find some work awaiting me.",
+          "alibi_confirmed": false,
+          "lie": "-",
+          "clues": [
+            {
+              "quote": "Why should I not go?",
+              "meaning": "Why should I not go?",
+              "points": "innocent",
+              "position": "20%"
+            },
+            {
+              "quote": "Only a joke, as like as not.",
+              "meaning": "I have had a joke, as like as not.",
+              "points": "innocent",
+              "position": "16%"
+            }
+          ],
+          "share": 3,
+          "reason": "No alibi; no motive; claims joke, contradicts serious threat."
+        }
+      ],
+      "status": "predicted",
+      "latency_s": 164.6
+    },
+    {
+      "read_percent": 50.0,
+      "victim": "Hugo Baskerville",
+      "crime": "Hugo Baskerville was murdered by a giant hound-like beast.",
+      "reasoning": "Sir Henry claims ignorance but was on the moor with Miss Stapleton. Mrs. Barrymore lies about weeping and shadows. Dr. Mortimer withholds facts. Holmes is present and truthful. Sir Charles is dead.",
+      "ranking": [
+        {
+          "name": "Sir Henry Baskerville",
+          "role": "Inherits estate, suspects danger, receives warning letter.",
+          "analysis": "Sir Henry mentions no prior presence at the Hall. He arrives in London, receives a letter, and expresses no prior knowledge of the Hall's state.",
+          "motive": "Financial gain from the estate and potential inheritance benefits.",
+          "alibi": "He is in charge of the Hall.",
+          "alibi_confirmed": false,
+          "lie": "He says he has no experience with the moor or the hound.",
+          "clues": [
+            {
+              "quote": "Why should I not go?",
+              "meaning": "Why should I not go?",
+              "points": "innocent",
+              "position": "20%"
+            },
+            {
+              "quote": "He and his wife had five hundred pounds each.",
+              "meaning": "He and his wife had five hundred pounds each.",
+              "points": "guilty",
+              "position": "25%"
+            }
+          ],
+          "share": 44,
+          "reason": "He claims no prior knowledge of the moor, yet was on it alone with Miss Stapleton."
+        },
+        {
+          "name": "Mrs. Barrymore",
+          "role": "Sobbed at night, shows emotional distress, may have hidden guilt.",
+          "analysis": "She wept at night; her eyes were red and swollen. She claims no involvement in the sound.",
+          "motive": "She may have a guilty memory or be oppressed by guilt over past events.",
+          "alibi": "I can answer for it that the sound could not have come from her.",
+          "alibi_confirmed": false,
+          "lie": "She claims the sound could not have come from her.",
+          "clues": [
+            {
+              "quote": "It was she, then, who wept in the night",
+              "meaning": "She wept in the night, and if she did so her husband must know it.",
+              "points": "guilty",
+              "position": "35%"
+            },
+            {
+              "quote": "A long black shadow was trailing down the corridor.",
+              "meaning": "A shadow of a man with a candle walked slowly down the corridor.",
+              "points": "guilty",
+              "position": "47%"
+            }
+          ],
+          "share": 33,
+          "reason": "She lies about weeping and shadows; claims no involvement but has emotional distress."
+        },
+        {
+          "name": "Dr. Mortimer",
+          "role": "Examined the body, noted hound footprints, questioned Barrymore.",
+          "analysis": "Dr. Mortimer claims to have withheld details to avoid public superstition and reputational damage.",
+          "motive": "Fear of Baskerville Hall's reputation worsening; desire to prevent public attention to supernatural claims",
+          "alibi": "I could not call you in, without disclosing these facts to the world",
+          "alibi_confirmed": false,
+          "lie": "-",
+          "clues": [
+            {
+              "quote": "You have indeed much to answer for",
+              "meaning": "He claims to have missed a scientific opportunity to investigate the scene",
+              "points": "innocent",
+              "position": "12%"
+            }
+          ],
+          "share": 23,
+          "reason": "He withholds facts to avoid scandal; no motive, but lies about missing scientific opportunity."
+        },
+        {
+          "name": "Sir Charles Baskerville",
+          "role": "Died at Baskerville Hall, body found with no injuries, footprints of a hound.",
+          "analysis": "Sir Charles had a nightly walk; his footprints changed after the moor-gate, suggesting he walked on toes, which contradicts normal gait.",
+          "motive": "He was childless and wanted the countryside to benefit from his wealth; others may have lost out.",
+          "alibi": "Sir Charles was at Baskerville Hall, walking down the yew alley.",
+          "alibi_confirmed": true,
+          "lie": "-",
+          "clues": [],
+          "share": 0,
+          "reason": "Dead; not a suspect."
+        },
+        {
+          "name": "Sherlock Holmes",
+          "role": "Investigates, observes details, questions motives and actions.",
+          "analysis": "Holmes is present and investigates; his identity is confirmed by Watson's record.",
+          "motive": "-",
+          "alibi": "He cannot leave town at present. He has other cases which engage his attention.",
+          "alibi_confirmed": false,
+          "lie": "-",
+          "clues": [
+            {
+              "quote": "Mr. Sherlock Holmes, who was usually very late in the mornings",
+              "meaning": "He is present and investigates the case.",
+              "points": "innocent",
+              "position": "0%"
+            }
+          ],
+          "share": 0,
+          "reason": "No alibi contradiction; his presence is confirmed, and he has no motive or lie."
+        }
+      ],
+      "status": "predicted",
+      "latency_s": 146.77
+    },
+    {
+      "read_percent": 72.0,
+      "victim": "Hugo Baskerville",
+      "crime": "Hugo Baskerville was murdered by a giant black hound-like beast.",
+      "reasoning": "Dr. Mortimer lies about examining the body and has an unconfirmed alibi. Barrymore lies about footprints and wife. Mrs. Lyons lies about attendance. Holmes lies about cases. Johnson has no evidence. Sir Charles is dead. Mortimer's lie and alibi gap are strongest.",
+      "ranking": [
+        {
+          "name": "Dr. Mortimer",
+          "role": "Examined the body, found footprints of a giant hound.",
+          "analysis": "Dr. Mortimer left the hospital upon marriage. He claims to have examined the body and found footprints of a giant hound. He did not call Holmes earlier due to fear of public exposure of supernatural claims.",
+          "motive": "To protect Baskerville Hall's reputation from being associated with supernatural events.",
+          "alibi": "He was at Charing Cross Hospital on the occasion of my marriage.",
+          "alibi_confirmed": false,
+          "lie": "He claims to have examined the body and found footprints of a giant hound, which contradicts the fact that he did not attend the scene.",
+          "clues": [
+            {
+              "quote": "I married, and so left the hospital, and with it all hopes of a consulting practice.",
+              "meaning": "Bad that he left hospital on marriage",
+              "points": "innocent",
+              "position": "3%"
+            },
+            {
+              "quote": "He had left his own marks all over that small patch of gravel.",
+              "meaning": "Footprints suggest a giant hound",
+              "points": "guilty",
+              "position": "12%"
+            }
+          ],
+          "share": 30,
+          "reason": "He claims to have examined the body, but was at hospital on marriage; contradiction in alibi and statement."
+        },
+        {
+          "name": "Barrymore",
+          "role": "Saw the murder and lied about footprints at the scene.",
+          "analysis": "Barrymore claims to be at the Hall, but evidence shows he was in London. He lied about the footprints and wept in the night.",
+          "motive": "To protect his brother, an escaped convict, from being caught.",
+          "alibi": "He is in charge of the Hall.",
+          "alibi_confirmed": false,
+          "lie": "He said the sound could not have come from his wife.",
+          "clues": [
+            {
+              "quote": "He is in charge of the Hall.",
+              "meaning": "He is in charge of the Hall.",
+              "points": "guilty",
+              "position": "25%"
+            },
+            {
+              "quote": "A long black shadow was trailing down the corridor.",
+              "meaning": "A long black shadow was trailing down the corridor.",
+              "points": "guilty",
+              "position": "47%"
+            }
+          ],
+          "share": 26,
+          "reason": "Lied about footprints and wife's voice; alibi unconfirmed, detail of shadow contradicts facts."
+        },
+        {
+          "name": "Mrs. Lyons",
+          "role": "Made an appointment with Sir Charles, denied going to meet him.",
+          "analysis": "She denied going to meet Sir Charles, yet admitted writing to him. Her denial of attendance contradicts her own admission of the appointment.",
+          "motive": "She wanted Sir Charles's help, possibly to escape financial or social ruin.",
+          "alibi": "I never went. Something intervened to prevent my going.",
+          "alibi_confirmed": false,
+          "lie": "She claims something prevented her from going, but does not specify what.",
+          "clues": [
+            {
+              "quote": "I never went. Something intervened to prevent my going.",
+              "meaning": "I never went. Something intervened to prevent my going.",
+              "points": "guilty",
+              "position": "66%"
+            },
+            {
+              "quote": "The matter is a very private one.",
+              "meaning": "The matter is a very private one.",
+              "points": "innocent",
+              "position": "67%"
+            }
+          ],
+          "share": 22,
+          "reason": "Denied meeting Sir Charles but admitted appointment; lie in alibi, motive plausible."
+        },
+        {
+          "name": "Sherlock Holmes",
+          "role": "Investigates the scene, questions witnesses, suspects the hound.",
+          "analysis": "Holmes is present at the scene, questioned witnesses, and is known to be a detective. His name is confirmed by a cabman, which contradicts his claim of being absent.",
+          "motive": "-",
+          "alibi": "He cannot leave town at present. He has other cases which engage his attention.",
+          "alibi_confirmed": false,
+          "lie": "He has other cases which engage his attention.",
+          "clues": [
+            {
+              "quote": "He has other cases which engage his attention.",
+              "meaning": "Holmes says he has other cases which engage his attention.",
+              "points": "innocent",
+              "position": "38%"
+            }
+          ],
+          "share": 19,
+          "reason": "Claimed to have other cases; contradicted by cabman sighting at scene."
+        },
+        {
+          "name": "Theophilus Johnson",
+          "role": "New arrival at hotel, possibly connected to the letter.",
+          "analysis": "The suspect is a coal-owner, not a lawyer, and is active, not elderly. His presence is confirmed by the hotel record.",
+          "motive": "Possibly connected to the letter and the family legend; may seek to exploit or harm the victim.",
+          "alibi": "he has used this hotel for many years, and he is very well known to us",
+          "alibi_confirmed": true,
+          "lie": "No statement contradicts facts or shows knowledge beyond presence at hotel.",
+          "clues": [
+            {
+              "quote": "he has used this hotel for many years, and he is very well known to us",
+              "meaning": "guilty",
+              "points": "guilty",
+              "position": "23%"
+            },
+            {
+              "quote": "Surely that must be the same Johnson whom I used to know",
+              "meaning": "innocent",
+              "points": "innocent",
+              "position": "23%"
+            }
+          ],
+          "share": 4,
+          "reason": "No contradiction in statement; presence confirmed, but no link to murder details."
+        },
+        {
+          "name": "Sir Charles Baskerville",
+          "role": "Died at Baskerville Hall, body found with no injuries.",
+          "analysis": "Sir Charles had a nightly routine; his footprints changed after the moor-gate, suggesting he walked on toes.",
+          "motive": "Sir Charles wanted to leave his wealth to the community, not to heirs; he feared the hall's reputation.",
+          "alibi": "Sir Charles was in the habit of walking down the yew alley every night.",
+          "alibi_confirmed": true,
+          "lie": "-",
+          "clues": [],
+          "share": 0,
+          "reason": "Died at Hall with no injuries; not present at scene, no motive or action."
+        }
+      ],
+      "status": "predicted",
+      "latency_s": 160.47
+    }
+  ]
+}

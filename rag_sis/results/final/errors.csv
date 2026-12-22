@@ -1,0 +1,111 @@
+﻿id,coverage,status,grade,question,reference_answer,answer
+q01,full,cited,w,How many credits and class hours does CSE2378 carry?,3 credits and 45 class hours.,"CSE2378 carries 3 credits and 15 weeks of class hours. [CSE2378/CSE2378_syllabus.pdf, p. 1]"
+q03,full,no_answer,n,Who wrote the book listed under Literature and what is its title?,"Robert Nystrom, Game Programming Patterns.",I could not verify all parts of the answer.
+q12,full,invalid_evidence,n,"Что произойдёт, если пропустить больше 30% занятий?",Студент получит F (Fail).,Не удалось подтвердить ответ цитатой из материалов.
+q18,full,invalid_evidence,n,Что означает выражение «овеществлённый вызов метода» в паттерне Command?,Вызов метода представлен как объект.,Не удалось подтвердить ответ цитатой из материалов.
+q20,full,no_answer,n,Какие две гарантии даёт Singleton по определению из лекции?,Единственный экземпляр класса и глобальная точка доступа к нему.,В материалах курса нет ответа на этот вопрос.
+q22,incomplete,invalid_evidence,n,От каких двух факторов Game Loop отделяет ход игрового времени?,От пользовательского ввода и скорости процессора.,Не удалось подтвердить ответ цитатой из материалов.
+q24,full,cited,p,Как Type Object позволяет создавать новые типы в рамках одного класса?,Каждый экземпляр этого класса представляет отдельный тип объекта.,"Type Object позволяет создавать новые типы в рамках одного класса, так как новые типы могут быть определены в данных на этапе выполнения программы, без необходимости перекомпиляции кода. [CSE2378/lecture_07.pdf, p. 5]"
+q26,full,invalid_evidence,n,Какие два момента разделяет Event Queue?,Момент отправки сообщения или события и момент его обработки.,Не удалось подтвердить ответ цитатой из материалов.
+q29,incomplete,no_answer,n,"In the basic loop, what comes between checking controls and drawing the next frame?",The update step advances the simulation.,The course materials do not contain the answer.
+q33,full,cited,p,"Instead of a collection of Boolean flags, what field tracks the heroine’s current condition in the revised code?",One state_ field of the State enum type.,"a single field [CSE2378/lecture_04_2.pdf, p. 6]"
+q35,incomplete,partial,p,Which pattern is practiced in week 13 and how does it avoid individual allocations?,Object Pool reuses objects from a fixed pool instead of allocating and freeing each separately.,"Assignment 11. Object Pool implementation [CSE2378/CSE2378_syllabus.pdf, p. 2]
+
+I could not verify all parts of the answer."
+q36,incomplete,no_answer,n,Как называется задание на 11-й неделе и какое свойство процессора использует этот подход?,Data locality. Организация данных ускоряет доступ к памяти за счёт кэша процессора.,Не удалось подтвердить все части ответа.
+q37,incomplete,no_answer,n,How does notification timing in the synchronous Observer implementation differ from Event Queue?,Observer calls listeners directly and waits for them. Event Queue separates sending from processing.,The course materials do not contain the answer.
+q38,incomplete,partial,p,Какой паттерн реализуют на 14-й неделе и какую простейшую структуру показывает соответствующая лекция?,"Spatial Partition, фиксированная сетка.","Assignment 12. Spatial partition implementation [CSE2378/CSE2378_syllabus.pdf, p. 2]
+
+Не удалось подтвердить все части ответа."
+csm_q02,full,partial,p,When and where does the CSM syllabus schedule regular classes?,Saturday from 14:00 to 17:00 in office 228.,"Saturday 14:00-17:00 [CSM/Mukasheva_Assel_Cyber Security Management.pdf, p. 1]
+
+I could not verify all parts of the answer."
+csm_q03,full,invalid_evidence,n,В какой день и в каком кабинете проходят консультации по CSM?,Во вторник в кабинете 275.,Не удалось подтвердить ответ цитатой из материалов.
+csm_q04,full,no_answer,n,How many class hours and credits does Cyber Security Management have?,45 class hours and 3 credits.,The course materials do not contain the answer.
+csm_q10,incomplete,no_answer,n,How long is the Cyber Security Management final and what is its maximum score?,100 minutes and 40 points.,I could not verify all parts of the answer.
+csm_q12,full,invalid_evidence,n,"According to CSM Lecture 9, how many third-party scripts does a web page load on average at runtime?",More than 30.,I could not verify the answer against the retrieved passages.
+csm_q18,full,cited,p,What is the central mechanism of social engineering in the CSM lecture?,Deceiving and manipulating people through human interaction.,"The central mechanism of social engineering is the dominance of human instincts over reason, which makes individuals vulnerable to manipulation. [CSM/Lecture_CSM_2 - for students.pdf, p. 15]"
+csm_q23,full,cited,w,Какой идентификатор названия беспроводной сети обсуждает лекция CSM о Wi-Fi?,SSID.,"Базовый идентификатор сетевого набора (BSSID) [CSM/Lecture_CSM_8.pdf, p. 3]"
+csm_q27,full,no_answer,n,Какие два примера идентификаторов для входа в систему приводит CSM помимо номера паспорта?,"Например, номер телефона и электронная почта.",В материалах курса нет ответа на этот вопрос.
+csm_q35,full,no_answer,n,Совпадает ли тема лекции №10 по календарю CSM с заголовком файла Lecture_CSM_10?,"Нет. В календаре Organizational Security Policies, в файле Penetration Testing.",Не удалось подтвердить все части ответа.
+csm_q38,incomplete,partial,p,Which CSM week covers vulnerability assessment in the calendar and what payment industry standard does the lecture cite?,Week 14. The lecture cites PCI DSS.,"PCI DSS [CSM/Lecture_CSM_13.pdf, p. 3]
+
+I could not verify all parts of the answer."
+padp_q02,full,partial,w,"В какой день, в какое время и где проводятся занятия PaDP?",В понедельник с 19:00 до 22:00 в кабинете 367.,"Занятия по PaDP проводятся в офисах 367 и 275. [PaDP/Privacy&DP_Mukasheva A.pdf, p. 1]
+
+Не удалось подтвердить все части ответа."
+padp_q03,full,cited,w,When and where are PaDP office hours?,Tuesday from 16:00 to 18:00 in office 275.,"The law in Kazakhstan entered into force on 18 January 2026. [PaDP/Lecture_PaDP_Lecture_9_2026.pdf, p. 17]
+
+The incident response plan steps are: Detect, Contain, Assess, Notify, Recover, Learn. [PaDP/Lecture_PaDP_Lecture_6_2026_6.pdf, p. 17]
+
+The classification system for digital objects begins in August 2026. [PaDP/Lecture_PaDP_Lecture_5_2026.pdf, p. 20]
+
+Office hours are 16:00–18:00 [PaDP/Privacy&DP_Mukasheva A.pdf, p. 1]"
+padp_q04,incomplete,no_answer,n,Сколько недель и аудиторных часов предусмотрено в PaDP?,15 недель и 45 аудиторных часов.,В материалах курса нет ответа на этот вопрос.
+padp_q08,incomplete,no_answer,n,Сколько процентов оценки PaDP отведено на посещаемость и активность?,0%.,В материалах курса нет ответа на этот вопрос.
+padp_q09,incomplete,no_answer,n,How long is the Privacy and Data Protection final and how many points is it worth?,180 minutes and up to 40 points.,I could not verify all parts of the answer.
+padp_q11,full,no_answer,n,How many articles does the PaDP overview slide list for the GDPR?,99 articles.,The course materials do not contain the answer.
+padp_q13,full,invalid_evidence,n,What absence threshold results in an F in Privacy and Data Protection?,Missing more than 30% of lessons.,I could not verify the answer against the retrieved passages.
+padp_q14,full,invalid_evidence,n,"Допустят ли студента PaDP к финалу при сумме 29,4 балла за две аттестации?","Нет. При 29,4 балла или меньше ставится F за курс.",Не удалось подтвердить ответ цитатой из материалов.
+padp_q17,full,cited,p,How does PaDP distinguish an assessment from an audit?,"An assessment may be an informal internal check. An audit is systematic, independent, documented and based on evidence and criteria.","An assessment is any assessment of how protective measures are working and may be internal and informal. [PaDP/Lecture_PaDP_Lecture_10_2026.pdf, p. 3]"
+padp_q18,full,invalid_evidence,n,Чем событие безопасности отличается от инцидента по лекции PaDP?,"Событие — любое зарегистрированное действие. Инцидент угрожает конфиденциальности, целостности или доступности.",Не удалось подтвердить ответ цитатой из материалов.
+padp_q20,incomplete,no_answer,n,Что означает принцип минимальных привилегий в PaDP?,"Человеку дают только тот доступ, который нужен для работы.",В материалах курса нет ответа на этот вопрос.
+padp_q22,full,no_answer,n,Как лекция PaDP различает открытый текст и шифротекст?,"Открытый текст — исходное читаемое сообщение, шифротекст — его зашифрованная форма.",В материалах курса нет ответа на этот вопрос.
+padp_q24,incomplete,no_answer,n,Почему косвенные идентификаторы в PaDP рассматривают в совокупности?,"Вместе они могут указать на человека, даже если по отдельности его не идентифицируют.",В материалах курса нет ответа на этот вопрос.
+padp_q25,full,no_answer,n,How do asset and threat differ in the PaDP risk model?,An asset is what we protect. A threat is something that can cause harm.,The course materials do not contain the answer.
+padp_q29,full,no_answer,n,How should a correction propagate through a data model according to PaDP Lecture 4?,One correction should be reflected in all copies of the data.,The course materials do not contain the answer.
+padp_q31,full,invalid_evidence,n,"In the PaDP hospital example, what can the accountant do with payment data and diagnoses?",The accountant can read and write payment data and has no access to diagnoses.,I could not verify the answer against the retrieved passages.
+padp_q33,full,invalid_evidence,n,"In PaDP, which risk response is illustrated by deciding not to collect unnecessary ID scans?",Risk avoidance.,I could not verify the answer against the retrieved passages.
+padp_q34,full,invalid_evidence,n,Куда и не позднее какой недели нужно отправить электронный проект и презентацию по PaDP?,В MS Teams не позднее 15-й недели.,Не удалось подтвердить ответ цитатой из материалов.
+padp_q35,incomplete,no_answer,n,"Which PaDP lecture number covers information security audits in the calendar, and what two things does an audit compare?",Lecture 10. It compares the criteria describing what should be with evidence of what actually is.,I could not verify all parts of the answer.
+padp_q36,full,partial,p,Какой номер в календаре PaDP отведён криптографическим методам и какая фраза служит примером открытого текста на слайде Basic Terms?,Лекция №8. Пример — «Meet at 10:00».,"8 [PaDP/Privacy&DP_Mukasheva A.pdf, p. 3]
+
+Не удалось подтвердить все части ответа."
+padp_q37,incomplete,no_answer,n,"Which two business assets besides intellectual property does the PaDP introduction list, and what does the risk lecture call something that could harm them?",Customer data and trade secrets. A potential cause of harm is a threat.,I could not verify all parts of the answer.
+padp_q38,incomplete,no_answer,n,"Какой источник риска указан для приложения кофейни в PaDP и когда, согласно лекции о доступе, при увольнении сотрудника отзывают права?",Сотрудник. Права отзывают в день увольнения.,Не удалось подтвердить все части ответа.
+nlp_q03,full,invalid_evidence,n,Сколько баллов даёт каждый из трёх компонентов оценки NLP по таблице Course Assessment Criteria?,"Midterm — 30, Endterm — 30, финальный экзамен — 40.",Не удалось подтвердить ответ цитатой из материалов.
+nlp_q05,incomplete,no_answer,n,Сколько студентов выполняют один финальный проект по NLP?,Два студента.,В материалах курса нет ответа на этот вопрос.
+nlp_q06,full,no_answer,n,What format and usual page count does the NLP project report require?,"IEEE conference paper format, normally 4–6 pages excluding references.",The course materials do not contain the answer.
+nlp_q07,incomplete,no_answer,n,Сколько баллов в рекомендуемой рубрике NLP отводится на индивидуальную устную защиту и понимание своего вклада?,25 баллов.,В материалах курса нет ответа на этот вопрос.
+nlp_q08,full,no_answer,n,What files must an NLP project team submit besides the paper and presentation slides?,Source code or notebooks and the datasets used.,The course materials do not contain the answer.
+nlp_q11,full,partial,p,"В примере NLP с 150 выбранными позициями BERT сколько заменяют маской, сколько случайным токеном и сколько оставляют без изменений?","120 масок, 15 случайных замен и 15 без изменений.","10% [NLP/Lecture9_Transformer_BERT.pdf, p. 10]
+
+Не удалось подтвердить все части ответа."
+nlp_q13,full,no_answer,n,Какой уровень использования генеративного ИИ прямо указан для курса NLP в абзаце This course follows?,"Уровень C, AI-Assisted Use.",В материалах курса нет ответа на этот вопрос.
+nlp_q15,full,no_answer,n,Можно ли на NLP ограничиться общей защитой оцениваемых SIS и практических заданий?,Нет. Каждое такое задание нужно защитить индивидуально.,В материалах курса нет ответа на этот вопрос.
+nlp_q16,full,invalid_evidence,n,Can an NLP student with exactly 29.4 points across both attestations take the final?,No. At 29.4 points or fewer there is no admission and the course grade is F.,I could not verify the answer against the retrieved passages.
+nlp_q22,full,no_answer,n,What does the LSTM forget gate control in the NLP sequence models lecture?,The fraction of the previous cell memory to retain.,The course materials do not contain the answer.
+nlp_q23,incomplete,cited,p,Какую пользу нескольких голов внимания иллюстрирует лекция NLP о Transformer?,"Разные головы могут параллельно учитывать разные связи, например синтаксические и смысловые.","Польза нескольких голов внимания — параллельная обработка внимания в нескольких головах. [NLP/Lecture8_Attention & Transformer Architecture.pdf, p. 13]"
+nlp_q24,full,no_answer,n,How does the NLP BERT lecture distinguish a token ID from an embedding?,An ID is a single number. An embedding is a vector of numbers.,The course materials do not contain the answer.
+nlp_q26,full,no_answer,n,How does mean pooling form a sentence vector in the NLP Sentence-BERT lecture?,Average each coordinate across token vectors while ignoring padding positions.,The course materials do not contain the answer.
+nlp_q28,full,no_answer,n,"In the NLP RAG pipeline, what happens during augmentation?","Code builds a prompt from the instruction, question and selected text.",The course materials do not contain the answer.
+nlp_q29,full,no_answer,n,"Почему при поиске в NLP запрос «course book» может плохо совпасть с «textbooks» у BM25, хотя смысл близок?","Лексический поиск опирается на совпадения слов, а семантический сравнивает векторные представления смысла.",В материалах курса нет ответа на этот вопрос.
+nlp_q31,full,invalid_evidence,n,"Как в примере NLP сделать написание текста единообразным, если в нём разный регистр, пунктуация и лишние пробелы?","Перевести в нижний регистр, убрать пунктуацию и лишние пробелы.",Не удалось подтвердить ответ цитатой из материалов.
+nlp_q32,full,cited,w,"In the NLP sentence the small cat sleeps well, which neighbors are added when the window around cat grows from 1 to 2?",The words the and well.,"the, small, sleeps, well [NLP/Lecture5.pdf, p. 5]"
+nlp_q33,incomplete,no_answer,n,"Какой вектор получится в примере NLP при усреднении двух токенов с координатами (1, 3) и (3, 1)?","(2, 2).",В материалах курса нет ответа на этот вопрос.
+nlp_q35,incomplete,invalid_evidence,n,На какой неделе по календарю NLP изучают нормализацию и во что в примере лекции превращается фраза The STUDENTS are studying NLP!!!?,На неделе 2. Результат — the students are studying nlp.,Не удалось подтвердить ответ цитатой из материалов.
+nlp_q37,full,no_answer,n,Сколько токенов с маркерами даёт BERT для I love NLP. и какие позиции следует пропустить при mean pooling в лекции Sentence-BERT?,Семь токенов с маркерами. При усреднении пропускают позиции заполнения padding.,Не удалось подтвердить все части ответа.
+nlp_q38,incomplete,cited,w,What is the size of the sentence vector in the NLP lab and which two semantic retrieval models are listed in the RAG comparison slide?,384 numbers. The slide lists SBERT and E5.,"The size of the sentence vector in the NLP lab is 384. [NLP/Lecture10_Sentence_BERT.pdf, p. 5]
+
+TF-IDF + logistic regression [NLP/Lecture12_RAG.pdf, p. 26]"
+pp1_q03,full,no_answer,n,На каких студентов рассчитан курс PP1 по описанию в силлабусе?,На первокурсников без опыта программирования.,В материалах курса нет ответа на этот вопрос.
+pp1_q04,full,invalid_evidence,n,Which programming language and programming style does PP1 emphasize?,C++ and procedure-oriented programming.,I could not verify the answer against the retrieved passages.
+pp1_q06,full,invalid_evidence,n,What share of the PP1 course grade comes from laboratory work?,10%.,I could not verify the answer against the retrieved passages.
+pp1_q15,full,invalid_evidence,n,"Допустят ли студента PP1 с суммой 29,4 балла за две аттестации к финальному экзамену?","Нет. При 29,4 балла или меньше студент не допускается и получает F за курс.",Не удалось подтвердить ответ цитатой из материалов.
+pp1_q16,full,invalid_evidence,n,What final exam score gives a PP1 student an F regardless of attestation marks?,9.4 points or less.,I could not verify the answer against the retrieved passages.
+pp1_q17,full,invalid_evidence,n,Чем различаются char и string в лекции PP1 о типах данных?,"char хранит один символ, string — последовательность символов.",Не удалось подтвердить ответ цитатой из материалов.
+pp1_q21,full,partial,p,"Какой размер в объявлении двумерного массива PP1 обозначает строки, а какой — столбцы?","Первый размер задаёт строки, второй — столбцы.","Первый размер в объявлении двумерного массива обозначает строки. [PP1/l5-two-dimensional-arrays.pdf, p. 4]
+
+Не удалось подтвердить все части ответа."
+pp1_q26,full,no_answer,n,When does PP1 recommend a void function instead of a value-returning one?,When the function performs an action and returns no value to the caller.,The course materials do not contain the answer.
+pp1_q27,full,partial,p,"Какая переменная в примере addToTotal из PP1 глобальная, а какая локальная и исчезает после вызова?","total — глобальная, doubled — локальная.","Локальная переменная, объявленная внутри функции, исчезает после вызова функции. [PP1/l7-functions.pdf, p. 9]
+
+Не удалось подтвердить все части ответа."
+pp1_q28,full,no_answer,n,What kind of input and output do the PP1 character checks isalpha and isdigit use?,Each checks one character and returns a true or false result.,The course materials do not contain the answer.
+pp1_q30,full,no_answer,n,"In the PP1 bit shift example, what do you get by shifting 5 one bit left and separately one bit right?",10 for the left shift and 2 for the right shift.,The course materials do not contain the answer.
+pp1_q32,full,partial,p,"Why might getline read an empty line immediately after cin >> x in PP1, and what fix does the slide suggest?",A leftover newline is still in the input buffer. Use cin.ignore() between the two reads.,"Because after cin >> x, a newline character remains in the input buffer, and getline reads this leftover newline as an empty line. [PP1/l6-string.pdf, p. 9]
+
+I could not verify all parts of the answer."
+pp1_q38,incomplete,partial,p,Which two array algorithms appear together in PP1 Lecture 5 and which header is listed for them in the Functions recap?,"sort and reverse, from <algorithm>.","sort and reverse [PP1/l5-two-dimensional-arrays.pdf, p. 7]
+
+I could not verify all parts of the answer."

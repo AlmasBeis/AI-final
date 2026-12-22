@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Rubik:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  html, body { margin: 0; background: transparent; } p { margin: 0; }
+  .funnel {
+    width: 1672px; padding: 4px;
+    display: flex; align-items: flex-start; justify-content: space-between;
+    font-family: 'Inter', Arial, sans-serif; color: #4A5568;
+  }
+  .stage { width: 288px; display: flex; flex-direction: column; align-items: center; }
+  .barbox { height: 190px; width: 100%; display: flex; align-items: center; justify-content: center; }
+  .bar {
+    width: 100%; border-radius: 14px;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Rubik', Arial, sans-serif; font-weight: 700; font-size: 60px; line-height: 1;
+  }
+  .s1 .bar { height: 190px; background: #D9D4C7; color: #14202E; }
+  .s2 .bar { height: 150px; background: #B9C1CD; color: #14202E; }
+  .s3 .bar { height: 112px; background: #7C8AA0; color: #FFFFFF; }
+  .s4 .bar { height: 78px;  background: #14202E; color: #FFFFFF; }
+  .s5 .bar { height: 78px;  background: #D06A14; color: #FFFFFF; font-size: 44px; }
+  .t { margin-top: 18px; font-size: 28px; font-weight: 600; color: #14202E; text-align: center; line-height: 1.2; }
+  .s5 .t { color: #A9520C; }
+  .d { margin-top: 6px; font-size: 22px; text-align: center; line-height: 1.3; }
+  .arrow { height: 190px; display: flex; align-items: center; color: #7C8AA0; font-size: 40px; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="funnel">
+  <div class="stage s1">
+    <div class="barbox"><div class="bar">1441</div></div>
+    <p class="t">chunks in the corpus</p>
+    <p class="d">63 PDFs · 5 courses<br>71–463 with a course filter</p>
+  </div>
+  <div class="arrow">›</div>
+  <div class="stage s2">
+    <div class="barbox"><div class="bar">≤ 60</div></div>
+    <p class="t">candidates</p>
+    <p class="d">30 from BM25<br>+ 30 from E5</p>
+  </div>
+  <div class="arrow">›</div>
+  <div class="stage s3">
+    <div class="barbox"><div class="bar">20</div></div>
+    <p class="t">after RRF fusion</p>
+    <p class="d">one ranked list</p>
+  </div>
+  <div class="arrow">›</div>
+  <div class="stage s4">
+    <div class="barbox"><div class="bar">5</div></div>
+    <p class="t">after reranking</p>
+    <p class="d">cross-encoder<br>goes to Qwen3</p>
+  </div>
+  <div class="arrow">›</div>
+  <div class="stage s5">
+    <div class="barbox"><div class="bar">1</div></div>
+    <p class="t">cited answer</p>
+    <p class="d">[file, p.] checked<br>or an honest refusal</p>
+  </div>
+</div>
+</body>
+</html>

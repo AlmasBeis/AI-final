@@ -1,0 +1,4 @@
+id,course,question,reference_answer,source_file,source_page,type
+p01,CSE2378,Which term is listed for Game Programming Patterns?,Fall 2026.,CSE2378_syllabus.pdf,1,factual
+p09,CSE2378,Which pattern is assigned for week 6 and where does its subclass get its operations?,Subclass Sandbox. The base class provides the operations.,CSE2378_syllabus.pdf;lecture_06.pdf,2;1,multi-hop
+p10,CSE2378,В какой аудитории пройдёт первая лекция?,The course materials do not contain the answer.,,,unanswerable

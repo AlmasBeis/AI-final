@@ -1,0 +1,51 @@
+id,course,question,reference_answer,source_file,source_page,type
+p01,CSE2378,Which term is listed for Game Programming Patterns?,Fall 2026.,CSE2378_syllabus.pdf,1,factual
+p02,CSE2378,Какой курс указан в качестве пререквизита?,Unity Game Engine for Software Engineers.,CSE2378_syllabus.pdf,2,factual
+p03,CSE2378,What share of the grade is Assignment 8 worth?,3%.,CSE2378_syllabus.pdf,4,factual
+p04,CSE2378,Можно ли пользоваться телефоном на занятии?,Телефон должен быть выключен во время занятия.,CSE2378_syllabus.pdf,5,policy
+p05,CSE2378,What illusion does Double Buffer create?,Sequential operations appear instantaneous or simultaneous.,lecture_05.pdf,1,definition
+p06,CSE2378,Какие четыре состояния есть у героини в примере с конечным автоматом?,"Стоит, прыгает, пригибается и ныряет.",lecture_04_2.pdf,5,definition
+p07,CSE2378,What is a cache hit?,The requested data is found in the cache.,lecture_10.pdf,4,definition
+p08,CSE2378,Как заранее избежать нехватки места в пуле для критически важных объектов?,"Подобрать размер пула так, чтобы он не переполнялся даже при максимальной нагрузке.",lecture_12.pdf,4,paraphrase
+p09,CSE2378,Which pattern is assigned for week 6 and where does its subclass get its operations?,Subclass Sandbox. The base class provides the operations.,CSE2378_syllabus.pdf;lecture_06.pdf,2;1,multi-hop
+p10,CSE2378,В какой аудитории пройдёт первая лекция?,The course materials do not contain the answer.,,,unanswerable
+csm_p01,CSM,What is the course code for Cyber Security Management?,CSE2326.,Mukasheva_Assel_Cyber Security Management.pdf,1,factual
+csm_p02,CSM,Кто автор книги Cyber Security в списке литературы CSM?,John G. Voeller.,Mukasheva_Assel_Cyber Security Management.pdf,2,factual
+csm_p03,CSM,How many points are allocated to the CSM laboratory work for modules 1 and 2?,5 points.,Mukasheva_Assel_Cyber Security Management.pdf,3,factual
+csm_p04,CSM,Сколько времени даёт CSM на сдачу пропущенной по уважительной причине работы без потери баллов?,Одну неделю.,Mukasheva_Assel_Cyber Security Management.pdf,6,policy
+csm_p05,CSM,Which two fields form cryptology according to CSM Lecture 3?,Cryptography and cryptanalysis.,Lecture_CSM_3 - for students.pdf,2,definition
+csm_p06,CSM,Что в лекции CSM называется идентификацией?,Распознавание субъекта по его идентификатору.,Lecture_CSM_11.pdf,2,definition
+csm_p07,CSM,What does PCI DSS stand for in CSM Lecture 13?,Payment Card Industry Data Security Standard.,Lecture_CSM_13.pdf,3,definition
+csm_p08,CSM,С какого процесса лекция CSM предлагает начать построение архитектуры кибербезопасности?,С управления рисками с учётом потребностей предприятия.,Lecture_CSM_12.pdf,2,paraphrase
+csm_p09,CSM,What topic is scheduled for week 7 of CSM and why is the administrator’s work continuous?,Administering a Secure Network. Networks can develop problems at any time and need ongoing monitoring.,Mukasheva_Assel_Cyber Security Management.pdf;Lecture_CSM_7.pdf,3;2,multi-hop
+csm_p10,CSM,Какой номер места в аудитории назначен первому студенту по списку на финале CSM?,The course materials do not contain the answer.,,,unanswerable
+padp_p01,PaDP,What is the discipline code for Privacy and Data Protection?,DSSC2306.,Privacy&DP_Mukasheva A.pdf,1,factual
+padp_p02,PaDP,Какие два курса указаны как постреквизиты PaDP?,Data science и BigData analytics.,Privacy&DP_Mukasheva A.pdf,2,factual
+padp_p03,PaDP,Which modules form the fourth block defended in week 15 of PaDP?,Modules 13 and 14.,Privacy&DP_Mukasheva A.pdf,4,factual
+padp_p04,PaDP,Разрешён ли генеративный ИИ по правилам PaDP?,Нет. Уровень A запрещает генеративный ИИ для учебных работ и академической деятельности.,Privacy&DP_Mukasheva A.pdf,5,policy
+padp_p05,PaDP,What does certification mean in the PaDP audit lecture?,An external audit resulting in a certificate.,Lecture_PaDP_Lecture_10_2026.pdf,3,definition
+padp_p06,PaDP,Какую формулу риска даёт лекция PaDP об инцидентах?,Риск равен произведению вероятности и воздействия.,Lecture_PaDP_Lecture_11_2026.pdf,4,definition
+padp_p07,PaDP,What is a direct identifier according to PaDP Lecture 9?,An identifier that immediately points to a particular person.,Lecture_PaDP_Lecture_9_2026.pdf,4,definition
+padp_p08,PaDP,"Почему, по лекции PaDP, компании применяют один строгий стандарт данных во всех странах?","Так дешевле, чем поддерживать разные версии продуктов для разных стран.",Lecture_PaDP_Lecture_3_2026.pdf,5,paraphrase
+padp_p09,PaDP,Does PaDP lecture 6 cover the same measures in the syllabus and in the lecture file?,"No. The calendar lists organizational measures, while the file covers technical measures.",Privacy&DP_Mukasheva A.pdf;Lecture_PaDP_Lecture_6_2026_6.pdf,3;1,multi-hop
+padp_p10,PaDP,Какой номер аудитории указан для пересдачи экзамена по PaDP?,The course materials do not contain the answer.,,,unanswerable
+nlp_p01,NLP,What discipline code appears on the NLP and Pattern Recognition Methods syllabus?,DSSC5101.,Syllabus_NLP&PRM_Bakiyev B.pdf,1,factual
+nlp_p02,NLP,На какой неделе студентам NLP раздают темы финального проекта?,На десятой неделе.,Syllabus_NLP&PRM_Bakiyev B.pdf,6,factual
+nlp_p03,NLP,"In the NLP logistic regression example, what class is predicted at probability 0.7503 with threshold 0.50?",Complaint.,Lecture4.pdf,10,factual
+nlp_p04,NLP,Какое правило NLP действует для мобильных телефонов на занятии?,Телефоны должны быть выключены во время занятия.,Syllabus_NLP&PRM_Bakiyev B.pdf,7,policy
+nlp_p05,NLP,How does NLP Lecture 5 define a word embedding?,A vector of learned numbers representing a word.,Lecture5.pdf,10,definition
+nlp_p06,NLP,Что обозначает POS-тег PROPN в лекции NLP?,Имя собственное.,Lecture6.pdf,7,definition
+nlp_p07,NLP,What is a large language model according to NLP Lecture 11?,A large neural network that learns from text.,Lecture11_LLM_and_Generative NLP.pdf,3,definition
+nlp_p08,NLP,Зачем в примере NLP с нормализацией записывать обработанный текст в новый столбец?,Чтобы сохранить исходный текст и сравнить его с обработанным.,Lecture2.pdf,10,paraphrase
+nlp_p09,NLP,Which two tagging tasks are on the NLP calendar for week 6 and how many labels per token does the sequence labeling slide assign?,POS tagging and named entity recognition. The slide assigns one label per token.,Syllabus_NLP&PRM_Bakiyev B.pdf;Lecture6.pdf,4;5,multi-hop
+nlp_p10,NLP,В какой аудитории пройдёт пересдача финального проекта NLP?,The course materials do not contain the answer.,,,unanswerable
+pp1_p01,PP1,What is the course code printed on the Programming Principles I syllabus?,CSCI1103.,PP1 Syllabus.pdf,1,factual
+pp1_p02,PP1,Сколько недель и аудиторных часов указано в продолжительности PP1?,15 недель и 60 аудиторных часов.,PP1 Syllabus.pdf,2,factual
+pp1_p03,PP1,Which platform is the main communication channel for PP1 throughout the semester?,MS Teams.,PP1 Syllabus.pdf,6,factual
+pp1_p04,PP1,"Как часто в PP1 нужно проверять каналы, команды и сообщения?",Ежедневно.,PP1 Syllabus.pdf,6,policy
+pp1_p05,PP1,What does Hamming weight count in PP1?,The number of bits equal to 1 in an integer’s binary representation.,l3-numeric-systems-bits-bitwise-operators.pdf,9,definition
+pp1_p06,PP1,Что возвращают методы front() и back() для непустой строки в PP1?,Первый и последний символы соответственно.,l6-string.pdf,7,definition
+pp1_p07,PP1,What is a function according to Programming Principles I?,A named reusable block of code performing one task.,l7-functions.pdf,4,definition
+pp1_p08,PP1,"Какая функция из PP1 округлит 4.1 вверх до 5, а какая округлит 4.9 вниз до 4?",ceil(4.1) и floor(4.9) соответственно.,l2-variables-and-data-types.pdf,6,paraphrase
+pp1_p09,PP1,Which PP1 lab is paired with two-dimensional arrays in the syllabus and how many integers fit in the lecture’s grid with 3 rows and 4 columns?,Lab 5. The grid holds 12 integers.,PP1 Syllabus.pdf;l5-two-dimensional-arrays.pdf,4;4,multi-hop
+pp1_p10,PP1,Какой номер аудитории зарезервирован для пересдачи первого квиза PP1?,The course materials do not contain the answer.,,,unanswerable

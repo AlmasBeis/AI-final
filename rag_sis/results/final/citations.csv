@@ -1,0 +1,168 @@
+﻿id,source,quote,claim,verbatim,linked,gold
+q01,CSE2378/CSE2378_syllabus.pdf:1,"COURSE DURATION: 3 credits, 15 weeks, 45 class hours",CSE2378 carries 3 credits and 15 weeks of class hours.,True,True,True
+q02,CSE2378/CSE2378_syllabus.pdf:1,"COURSE DURATION: 3 credits, 15 weeks, 45 class hours",Курс длится 15 недель.,True,True,True
+q04,CSE2378/CSE2378_syllabus.pdf:2,Assignment 2. Observer implementation | 3,3 балла,True,True,True
+q04,CSE2378/CSE2378_syllabus.pdf:2,3 | Assignment 2. Observer implementation | 3,на 3-й неделе,True,True,True
+q05,CSE2378/CSE2378_syllabus.pdf:2,Assignments | 36%,36%,True,True,True
+q06,CSE2378/CSE2378_syllabus.pdf:3,Behavioural patterns: Assignment 6. Type Object | Chapter 4,На неделе 7,True,True,False
+q07,CSE2378/CSE2378_syllabus.pdf:4,Midterm | 8 | 12%,Midterm in week 8,True,True,True
+q07,CSE2378/CSE2378_syllabus.pdf:4,Endterm | 15 | 12%,Endterm in week 15,True,True,True
+q08,CSE2378/CSE2378_syllabus.pdf:4,Midterm | 8 | 12%,12%,True,True,True
+q08,CSE2378/CSE2378_syllabus.pdf:4,Endterm | 15 | 12%,12%,True,True,True
+q09,CSE2378/CSE2378_syllabus.pdf:4,"1st attestation - 30p, 2nd attestation - 30p",30 points,True,True,True
+q10,CSE2378/CSE2378_syllabus.pdf:5,Final exam duration is 180 min,Финальный экзамен длится 180 минут.,True,True,True
+q10,CSE2378/CSE2378_syllabus.pdf:5,"Final exam duration is 180 min, of which 60 minutes for the test and the rest of the time is to defend the group project.",60,True,True,True
+q11,CSE2378/CSE2378_syllabus.pdf:5,Maximum number of points is 40.,The maximum number of points on the final exam is 40.,True,True,True
+q13,CSE2378/CSE2378_syllabus.pdf:5,"If for two attestations student receives 29.4 or less points, this student is not accepted to final exam and for all course he (she) receives «F (Fail)» grade;",No,True,True,True
+q14,CSE2378/CSE2378_syllabus.pdf:5,"If student receives 9.4 or less points on final exam, then independently on how many points he (she) received for two attestations, in whole he (she) receives «F (Fail)» grade;",При результате 9.4 или менее баллов на финальном экзамене,True,True,True
+q15,CSE2378/CSE2378_syllabus.pdf:5,students must disclose the AI tool(s) used and briefly describe how they contributed to the work.,Students must disclose the AI tool(s) used and briefly describe how they contributed to the work.,True,True,True
+q16,CSE2378/CSE2378_syllabus.pdf:6,B+ 85-89% | Has mastered the course material at no less than 75%;,85-89%,True,True,True
+q17,CSE2378/lecture_01.pdf:2,"The measure of a design is how easily it accommodates changes. With no changes, it’s a runner who never leaves the starting line.","Good design in terms of making changes means that the codebase accommodates changes easily, so that modifications do not disturb the overall structure or functionality.",True,True,True
+q17,CSE2378/lecture_01.pdf:4,"Every time you make a change or implement a feature, you have to work hard to integrate it gracefully into the rest of the program.","When making changes, one must integrate new features or fixes gracefully into the existing code, organizing it well and maintaining structure through thousands of small changes.",True,True,False
+q19,CSE2378/lecture_03.pdf:14,It lets a subject indirectly communicate with some observer without being statically bound to it.,The Observer pattern lets the sender notify listeners without knowing who they are or how many there are.,True,True,False
+q21,CSE2378/lecture_04_2.pdf:5,The machine can only be in one state at a time.,one,True,True,True
+q23,CSE2378/lecture_05_3.pdf:4,"The game world maintains a collection of objects. Each object implements an update method that simulates one frame of the object’s behavior. Each frame, the game updates every object in the collection.","Each object implements an update method that simulates one frame of the object’s behavior, and the game updates every object in the collection during each frame.",True,True,False
+q24,CSE2378/lecture_07.pdf:5,we have the ability to define new types of monsters completely in data,"Type Object позволяет создавать новые типы в рамках одного класса, так как новые типы могут быть определены в данных на этапе выполнения программы, без необходимости перекомпиляции кода.",True,True,False
+q25,CSE2378/lecture_05_3.pdf:13,this lets you decouple parts of a single entity from each other.,"The Component pattern avoids coupling between domains such as AI, physics, and rendering within a single entity.",True,True,False
+q27,CSE2378/lecture_09_2.pdf:2,This is the Service Locator pattern in a nutshell — it decouples code that needs a service from both who it is (the concrete implementation type) and where it is (how we get to the instance of it).,The Service Locator exposes a service to its clients by providing a centralized interface that hides the concrete implementation and the process of locating the service.,True,True,False
+q28,CSE2378/lecture_11.pdf:6,"flag is set when the derived data is needed, then it is reprocessed and the flag is cleared. Otherwise, the previous cached derived data is used.","Dirty Flag помогает избегать ненужной работы, потому что он откладывает вычисление дорогостоящих данных до того момента, когда они действительно необходимы.",True,True,False
+q30,CSE2378/lecture_03.pdf:7,"The subject invokes its observers directly, which means it doesn’t resume its own work until all of the observers have returned from their notification methods. A slow observer can block a subject.","Потому что наблюдатель получает уведомление синхронно, и отправитель не продолжает свою работу до тех пор, пока все наблюдатели не завершат выполнение своих методов.",True,True,True
+q31,CSE2378/lecture_05.pdf:4,"As long as it times that switch at the end of a refresh, we won’t get any tearing, and the entire scene will appear all at once.","As long as it times that switch at the end of a refresh, we won’t get any tearing, and the entire scene will appear all at once.",True,True,True
+q32,CSE2378/lecture_13.pdf:1,Intent Efficiently locate objects by storing them in a data structure organized by their positions.,"Хранить игровые объекты в пространственной структуре данных, организованной по их положениям, чтобы эффективно искать объекты по местоположению.",True,True,True
+q33,CSE2378/lecture_04_2.pdf:6,we simplified the mutable state to a single field,a single field,True,True,True
+q34,CSE2378/CSE2378_syllabus.pdf:5,the rest of the time is to defend the group project,Студент занимается защитой группового проекта.,True,True,True
+q35,CSE2378/CSE2378_syllabus.pdf:2,13 | Assignment 11. Object Pool implementation | 3,Assignment 11. Object Pool implementation,True,True,True
+q38,CSE2378/CSE2378_syllabus.pdf:2,14 | Assignment 12. Spatial partition implementation | 3,Assignment 12. Spatial partition implementation,True,True,True
+csm_q01,CSM/Mukasheva_Assel_Cyber Security Management.pdf:1,Term: Fall 2024,Осень 2024 года,True,True,True
+csm_q02,CSM/Mukasheva_Assel_Cyber Security Management.pdf:1,Saturday 14:00-17:00,Saturday 14:00-17:00,True,True,True
+csm_q05,CSM/Mukasheva_Assel_Cyber Security Management.pdf:2,The knowledge and skills acquired in the Cybersecurity Management course are utilized in writing research papers and performing experiments.,для написания научных статей и проведения экспериментов,True,True,True
+csm_q06,CSM/Mukasheva_Assel_Cyber Security Management.pdf:2,SIS 20%,SIS is assigned 20%.,True,True,True
+csm_q06,CSM/Mukasheva_Assel_Cyber Security Management.pdf:2,TSIS 20%,TSIS is assigned 20%.,True,True,True
+csm_q07,CSM/Mukasheva_Assel_Cyber Security Management.pdf:3,"7 Module-3, 4 (laboratory works)",На неделе 7,True,True,True
+csm_q08,CSM/Mukasheva_Assel_Cyber Security Management.pdf:4,15 Lecture #14. Business Continuity Management. 1 2 End of term 1 2,Lecture #14. Business Continuity Management,True,True,True
+csm_q09,CSM/Mukasheva_Assel_Cyber Security Management.pdf:4,1. Midterm * 5%,5%,True,True,True
+csm_q09,CSM/Mukasheva_Assel_Cyber Security Management.pdf:4,2. Endterm * 5%,5%,True,True,True
+csm_q11,CSM/Mukasheva_Assel_Cyber Security Management.pdf:5,"Intermediate attestations (on 8th and 15th week) join topics of all lectures, practice, laboratories, SIS, TSIS and materials for reading discussed to the time of attestation.",В 8-й и 15-й неделях проводятся промежуточные аттестации.,True,True,True
+csm_q11,CSM/Mukasheva_Assel_Cyber Security Management.pdf:5,"Maximum number of points within attendance, activity, SIS, TSIS and laboratories for each attestation is 30 points.",Каждая промежуточная аттестация даёт максимум 30 баллов.,True,True,True
+csm_q13,CSM/Mukasheva_Assel_Cyber Security Management.pdf:5,If student missed more than 40% of lessons student receives «F (Fail)» grade;,При доле пропусков занятий более 40% студент получает F.,True,True,True
+csm_q14,CSM/Mukasheva_Assel_Cyber Security Management.pdf:5,"If for two attestations student receives 29 or less points, this student is not accepted to final exam and for all course he (she) receives «F (Fail)» grade;",No,True,True,True
+csm_q15,CSM/Mukasheva_Assel_Cyber Security Management.pdf:5,"If student receives on final exam 19 or less points, then independently on how many points he (she) received for two attestations, in whole he (she) receives «F (Fail)» grade;",19 или меньше баллов,True,True,True
+csm_q16,CSM/Mukasheva_Assel_Cyber Security Management.pdf:5,It is forbidden to change the topic of the course project and change the composition of the team after 2 weeks of training.,After 2 weeks of training,True,True,True
+csm_q17,CSM/Lecture_CSM_1_for students.pdf:3,Information security is the protection of information and its supporting infrastructure from accidental or intentional impacts of natural or artificial nature that may cause damage to owners or users of information.,"Информационная безопасность защищает информацию и её поддержку инфраструктуру от случайных или намеренных воздействий природного или искусственного происхождения, которые могут привести к ущербу для владельцев или пользователей информации.",True,True,False
+csm_q18,CSM/Lecture_CSM_2 - for students.pdf:15,"The dominance of some instincts suppresses the capabilities of reason, which makes humans vulnerable to social engineering techniques.","The central mechanism of social engineering is the dominance of human instincts over reason, which makes individuals vulnerable to manipulation.",True,True,False
+csm_q19,CSM/Lecture_CSM_5.pdf:2,"the purpose of which is to deny service to the system, i.e., to create conditions under which legitimate users of the system cannot access system resources or this access is significantly impeded.","DoS влияет на законных пользователей, так как создает условия, при которых легальные пользователи не могут получить доступ к ресурсам системы или этот доступ значительно затрудняется.",True,True,True
+csm_q20,CSM/Lecture_CSM_11.pdf:3,"Authentication is an authentication procedure (a user is verified by a password, an email is verified by an electronic signature, etc.)","Authentication is an authentication procedure (a user is verified by a password, an email is verified by an electronic signature, etc.)",True,True,True
+csm_q21,CSM/Lecture_CSM_11.pdf:4,"Authorization is granting access to a resource (e.g., email).","Авторизация — это предоставление доступа к ресурсу (например, электронной почте).",True,True,True
+csm_q22,CSM/Lecture_CSM_7.pdf:2,"In a nutshell, this includes keeping the system up and running and managing it completely.","In a nutshell, this includes keeping the system up and running and managing it completely.",True,True,True
+csm_q23,CSM/Lecture_CSM_8.pdf:3,another identifier - BSSID (Basic Service Set Identifie) - is still broadcast to the public,Базовый идентификатор сетевого набора (BSSID),True,True,True
+csm_q24,CSM/Lecture_CSM_11.pdf:3,"Password - what we know (word, PIN, code for a lock, graphic key) Device - what we have (plastic card, lock key, USB key) Biometrics - something that is part of us (fingerprint, portrait, retina)","CSM uses three factor categories for authentication: Password (what we know), Device (what we have), and Biometrics (something that is part of us).",True,True,True
+csm_q25,CSM/Lecture_CSM_12.pdf:3,Confidentiality Integrity Availability,"Конфиденциальность, целостность, доступность",True,True,True
+csm_q26,CSM/Lecture_CSM_13.pdf:3,protect the private data of credit cards owned by customers,the private data of credit cards owned by customers,True,True,True
+csm_q28,CSM/Lecture_CSM_12.pdf:4,"Threats may be natural or man-made, accidental or deliberate, random or deterministic.",A threat is a way in which vulnerabilities can be exploited to cause damage to an asset.,True,True,True
+csm_q29,CSM/Lecture_CSM_6.pdf:3,"it should not only be posted on a shared resource for the department, but also saved locally on the engineers' computers.",На компьютерах инженеров,True,True,True
+csm_q30,CSM/Lecture_CSM_11.pdf:4,"Authorization is granting access to a resource (e.g., email).",authorization,True,True,True
+csm_q31,CSM/Mukasheva_Assel_Cyber Security Management.pdf:2,"Students who get more points than the required maximum for in-class, final testing are awarded bonus points in the amount exceeded.",Студенты получают бонусные баллы в размере превышения максимального количества баллов за в-классные и итоговые тесты.,True,True,True
+csm_q32,CSM/Lecture_CSM_6.pdf:3,You should have console access to all equipment and this access should not be dependent on the health of the user data network.,Console access,True,True,True
+csm_q33,CSM/Lecture_CSM_2 - for students.pdf:2,to obtain sensitive information,С помощью манипуляции жертвой с помощью социальной инженерии пытаются получить чувствительную информацию.,True,True,True
+csm_q34,CSM/Mukasheva_Assel_Cyber Security Management.pdf:5,"In the case of missing or being late for final exam without plausible reason, independently on how many points he (she) received for two attestations, in whole he (she) receives «F (Fail)» grade.","The student receives an ""F (Fail)"" grade for the course.",True,True,True
+csm_q36,CSM/Mukasheva_Assel_Cyber Security Management.pdf:3,Lecture #4. Wireless Network Security. Investigation of incidents related to cloud applications.,Wireless Network Security. Investigation of incidents related to cloud applications.,True,True,True
+csm_q36,CSM/Lecture_CSM_4.pdf:1,Advanced Cryptography,Advanced Cryptography,True,True,True
+csm_q37,CSM/Mukasheva_Assel_Cyber Security Management.pdf:3,Lecture #6. Mobile Device Security. Investigation of incidents related to mobile device security,Тема лекции №6 в календаре CSM: Мобильная безопасность устройств.,True,True,True
+csm_q37,CSM/Lecture_CSM_6.pdf:1,"Lecture 6 Network Security Devices, Design, and Technology","Тема лекции №6 на титульном слайде файла: Безопасность сетевых устройств, проектирование и технологии.",True,True,True
+csm_q38,CSM/Lecture_CSM_13.pdf:3,PCI DSS stands for Payment Card Industry Data Security Standard,PCI DSS,True,True,True
+padp_q01,PaDP/Privacy&DP_Mukasheva A.pdf:1,Term: Fall 2026,Fall 2026,True,True,True
+padp_q02,PaDP/Privacy&DP_Mukasheva A.pdf:1,Office 367 Office 275,Занятия по PaDP проводятся в офисах 367 и 275.,True,True,True
+padp_q03,PaDP/Lecture_PaDP_Lecture_9_2026.pdf:17,18 Jan 2026 entered into force,The law in Kazakhstan entered into force on 18 January 2026.,True,True,False
+padp_q03,PaDP/Lecture_PaDP_Lecture_6_2026_6.pdf:17,1. Detect 2. Contain 3. Assess 4. Notify 5. Recover 6. Learn,"The incident response plan steps are: Detect, Contain, Assess, Notify, Recover, Learn.",True,True,False
+padp_q03,PaDP/Lecture_PaDP_Lecture_5_2026.pdf:20,"Kazakhstan, starting from August 25, 2026",The classification system for digital objects begins in August 2026.,True,True,False
+padp_q03,PaDP/Privacy&DP_Mukasheva A.pdf:1,Office Hours Tel. e-mail about the Instructor Assel Monday Tuesday ——— 19:00-22:00 16:00-18:00,Office hours are 16:00–18:00,True,True,True
+padp_q05,PaDP/Privacy&DP_Mukasheva A.pdf:2,"Security Engineering / R. Anderson. - 2nd éd.- USA : WILEY, 2010.",2nd edition,True,True,True
+padp_q06,PaDP/Privacy&DP_Mukasheva A.pdf:2,SIS ne 40%,40%,True,True,True
+padp_q07,PaDP/Privacy&DP_Mukasheva A.pdf:2,Midterm 10%,Midterm is worth 10%,True,True,True
+padp_q07,PaDP/Privacy&DP_Mukasheva A.pdf:2,Endterm 10%,Endterm is worth 10%,True,True,True
+padp_q10,PaDP/Privacy&DP_Mukasheva A.pdf:4,Lecture #13. International and Cross-Border Data Transfers re. a,Лекция №13 посвящена международным и трансграничным передачам данных.,True,True,True
+padp_q12,PaDP/Lecture_PaDP_Lecture_3_2026.pdf:5,The term was introduced by Professor Anu Bradford (Columbia University),Профессор Ану Брадфорд (Колумбийский университет),True,True,True
+padp_q15,PaDP/Privacy&DP_Mukasheva A.pdf:5,"If student receives on final exam 9.4 or less points, then independently on how many points he (she) received for two attestations, in whole he (she) receives «F (Fail)» grade",9.4 or less points,True,True,True
+padp_q16,PaDP/Privacy&DP_Mukasheva A.pdf:5,"a printed course project, a presentation and a software implementation of the project.","Печатный курсовой проект, презентация и программная реализация проекта.",True,True,True
+padp_q17,PaDP/Lecture_PaDP_Lecture_10_2026.pdf:3,Any assessment of how protective measures are working may be internal and informal,An assessment is any assessment of how protective measures are working and may be internal and informal.,True,True,True
+padp_q19,PaDP/Lecture_PaDP_Lecture_11_2026.pdf:3,"An incident that resulted in the loss, alteration, disclosure, or unauthorized access to personal data","An incident that resulted in the loss, alteration, disclosure, or unauthorized access to personal data",True,True,True
+padp_q21,PaDP/Lecture_PaDP_Lecture_6_2026_6.pdf:7,"permissions are assigned to roles, not to individuals (role-based access control, RBAC).","Permissions are assigned to roles, not to individuals.",True,True,True
+padp_q23,PaDP/Lecture_PaDP_Lecture_5_2026.pdf:5,1. Type of data e-mail or fingerprint?,Type of data,True,True,True
+padp_q23,PaDP/Lecture_PaDP_Lecture_5_2026.pdf:5,2. Volume 300 clients or 3 million?,Volume,True,True,True
+padp_q23,PaDP/Lecture_PaDP_Lecture_5_2026.pdf:5,"3. Impact (C, I, A) a leaked diagnosis or a leaked newsletter list?","Impact (C, I, A)",True,True,True
+padp_q23,PaDP/Lecture_PaDP_Lecture_5_2026.pdf:5,4. Threats a careless employee or a hacker group?,Threats,True,True,True
+padp_q26,PaDP/Lecture_PaDP_Lecture_10_2026.pdf:4,The bank verifies the cloud provider,Второй стороной аудит является проверка банком облачного поставщика.,True,True,True
+padp_q27,PaDP/Lecture_PaDP_Lecture_11_2026.pdf:7,A conscious and recorded decision made by the risk owner,Retaining a risk means a conscious and recorded decision made by the risk owner to accept the residual risk after risk management actions have been applied.,True,True,True
+padp_q28,PaDP/Lecture_PaDP_Lecture_12_2026.pdf:3,Employment Inequality of parties: consent is rarely free,Employment,True,True,True
+padp_q28,PaDP/Lecture_PaDP_Lecture_12_2026.pdf:3,Finance It determines access to credit; the goal of scammers,Finance,True,True,True
+padp_q28,PaDP/Lecture_PaDP_Lecture_12_2026.pdf:3,"Health Special category; once leaked, it cannot be changed",Health,True,True,True
+padp_q28,PaDP/Lecture_PaDP_Lecture_12_2026.pdf:3,Communications Содержание и метаданные раскрывают личную жизнь,Communications,True,True,True
+padp_q30,PaDP/Lecture_PaDP_Lecture_2_2026.pdf:7,"The law distinguishes between these roles because, when IT functions are outsourced, they are often handled by different companies","Курс PaDP разделяет роли владельца и оператора, потому что закон различает эти роли, так как при передаче функций ИТ часто они выполняются разными компаниями.",True,True,True
+padp_q32,PaDP/Lecture_PaDP_Lecture_12_2026.pdf:4,guessed pregnancy based on purchases such as unscented cream (2012),"Пример из PaDP: модель Target определил беременность на основе покупок, таких как непахнущий крем (2012).",True,True,True
+padp_q36,PaDP/Privacy&DP_Mukasheva A.pdf:3,Lecture #8. Cryptographic Methods of Data Protection,8,True,True,True
+nlp_q01,NLP/Syllabus_NLP&PRM_Bakiyev B.pdf:1,Term: Fall 2026,В семестре Fall 2026,True,True,True
+nlp_q02,NLP/Syllabus_NLP&PRM_Bakiyev B.pdf:1,Instructor’s full name: Bakhyt Bakiyev,Bakhyt Bakiyev,True,True,True
+nlp_q04,NLP/Syllabus_NLP&PRM_Bakiyev B.pdf:6,"Intermediate attestations (in Weeks 8 and 15) cover topics from all lectures, practical sessions, laboratories, SIS, TSIS, and reading materials discussed up to the time of attestation.",The NLP intermediate attestations are scheduled in Week 8 and Week 15.,True,True,True
+nlp_q09,NLP/Syllabus_NLP&PRM_Bakiyev B.pdf:6,Project presentations and individual defenses will take place during Week 15.,В неделю 15,True,True,True
+nlp_q10,NLP/Syllabus_NLP&PRM_Bakiyev B.pdf:6,its duration is 180 minutes,180 minutes,True,True,True
+nlp_q11,NLP/Lecture9_Transformer_BERT.pdf:10,10% left unchanged,10%,True,True,True
+nlp_q12,NLP/Lecture10_Sentence_BERT.pdf:5,The model in the lab returns 384 numbers for either sentence.,384,True,True,True
+nlp_q12,NLP/Lecture10_Sentence_BERT.pdf:34,The model is built with 384 values per token vector. Mean pooling keeps 384 values for each text.,384,True,True,False
+nlp_q14,NLP/Syllabus_NLP&PRM_Bakiyev B.pdf:7,"When AI use is permitted, students must disclose the AI tool(s) used and briefly describe how they contributed to the work.",Students must disclose the AI tool(s) used and briefly describe how they contributed to the work.,True,True,True
+nlp_q17,NLP/Lecture1.pdf:3,NLP = methods that help computers analyze and use human language.,"В первой лекции NLP под обработкой естественного языка понимают методы, которые помогают компьютерам анализировать и использовать естественный язык.",True,True,True
+nlp_q18,NLP/Lecture1.pdf:10,Feature input X: the text or numerical representation of the text. Target y: the correct answer or label.,"X represents the input text or its numerical representation, and y represents the correct answer or label.",True,True,True
+nlp_q19,NLP/Lecture3.pdf:10,A count of 2 becomes 1. A count of 0 stays 0.,"Бинарное представление слов кодирует наличие слова в документе (1) или его отсутствие (0), независимо от частоты.",True,True,True
+nlp_q20,NLP/Lecture5.pdf:5,A context window decides which nearby words count as neighbors.,A context window determines which nearby words count as neighbors.,True,True,True
+nlp_q21,NLP/Lecture7.pdf:3,xt : Current input vector at time step t,x_t обозначает текущий вектор входа на шаге t.,True,True,True
+nlp_q21,NLP/Lecture7.pdf:3,ht-1 : Previous hidden state vector,h_(t−1) обозначает предыдущий вектор скрытого состояния.,True,True,True
+nlp_q23,NLP/Lecture8_Attention & Transformer Architecture.pdf:13,Parallel multi-head attention processing,Польза нескольких голов внимания — параллельная обработка внимания в нескольких головах.,True,True,False
+nlp_q25,NLP/Lecture9_Transformer_BERT.pdf:5,The ## tells you that p continues the word.,"Префикс ## указывает, что токен является продолжением предыдущего слова.",True,True,True
+nlp_q27,NLP/Lecture11_LLM_and_Generative NLP.pdf:5,"The decoder uses attention to read current and earlier tokens, not future tokens.",При маскированном внимании декодеру доступны только текущий и предыдущие токены.,True,True,True
+nlp_q27,NLP/Lecture8_Attention & Transformer Architecture.pdf:12,Causal Masking: Preventing Future Peeking,"Декодер не может видеть будущие токены, что предотвращает «прогнозирование вперёд».",True,True,False
+nlp_q30,NLP/Lecture8_Attention & Transformer Architecture.pdf:15,"BERT looks at ""muddy"" for the first ""bank"" (River bank), and ""manager"" for the second ""bank"" (Financial institution). Produces two completely distinct, highly accurate contextual embeddings for the identical word.","BERT can give different vectors to 'bank' in different contexts because it uses bidirectional self-attention to consider the full context of the sentence, allowing it to disambiguate between geographical and financial meanings.",True,True,False
+nlp_q32,NLP/Lecture5.pdf:5,"Window 2: the, small, sleeps, well","the, small, sleeps, well",True,True,True
+nlp_q34,NLP/Lecture12_RAG.pdf:6,G: Qwen3 LLM Reads the prompt and generates an answer,The Qwen3 LLM writes the final response in the NLP retrieval example.,True,True,False
+nlp_q34,NLP/Lecture12_RAG.pdf:6,G: Qwen3 LLM Reads the prompt and generates an answer,Qwen3,True,True,False
+nlp_q34,NLP/Lecture12_RAG.pdf:3,"G — Generation A generative LLM, such as Qwen3, reads the prompt and writes an answer.",Qwen3,True,True,True
+nlp_q36,NLP/Syllabus_NLP&PRM_Bakiyev B.pdf:4,5 ee Distributional semantics; Word2Vec; CBOW/Skip-gram concept; P3,Week 5,True,True,True
+nlp_q36,NLP/Lecture5.pdf:5,Center word: cat,cat,True,True,True
+nlp_q38,NLP/Lecture10_Sentence_BERT.pdf:5,The model in the lab returns 384 numbers for either sentence.,The size of the sentence vector in the NLP lab is 384.,True,True,True
+nlp_q38,NLP/Lecture12_RAG.pdf:26,TF-IDF + logistic regression (×3),TF-IDF + logistic regression,True,True,False
+pp1_q01,PP1/PP1 Syllabus.pdf:1,Term: Fall 2026,Осень 2026 года,True,True,True
+pp1_q02,PP1/PP1 Syllabus.pdf:1,Number of credits: 4,4,True,True,False
+pp1_q05,PP1/PP1 Syllabus.pdf:5,Quiz | 5% Quiz 2 (aka midterm) 15% Quiz3 : 15% Quiz 4 (aka endterm) 15%,5% + 15% + 15% + 15% = 50%,True,True,False
+pp1_q07,PP1/PP1 Syllabus.pdf:5,Final exam 40%,40%,True,True,False
+pp1_q08,PP1/PP1 Syllabus.pdf:6,Quizzes will be held every three to four weeks.,Every three to four weeks,True,True,True
+pp1_q09,PP1/l5-two-dimensional-arrays.pdf:10,"Week 7 is Quiz 2, covering lectures 1 through 5.",Лекции 1 по 5,True,True,False
+pp1_q09,PP1/l5-two-dimensional-arrays.pdf:9,"Quiz 2 (lectures 1-5, the midterm) is next week — this lab is the last new material it covers.",Лекции 1 по 5,True,True,False
+pp1_q10,PP1/PP1 Syllabus.pdf:5,Quiz 3 (Lecture 1-8),Lectures 1 through 8,True,True,True
+pp1_q11,PP1/l3-numeric-systems-bits-bitwise-operators.pdf:5,=> read bottom-up: 1011,1011,True,True,True
+pp1_q12,PP1/l6-string.pdf:3,"string city = ""Almaty"";",Almaty,True,True,True
+pp1_q13,PP1/PP1 Syllabus.pdf:7,Level D - Al-Integrated.,Уровень использования ИИ — Level D — AI-Integrated.,True,True,True
+pp1_q13,PP1/PP1 Syllabus.pdf:7,AI will not be permitted during exams,ИИ не разрешён на экзаменах.,True,True,True
+pp1_q14,PP1/PP1 Syllabus.pdf:6,Appellation for the quiz (exam/test or other scoring activity) has to be done within 24 — after the quiz,24 hours,True,True,True
+pp1_q18,PP1/l2-variables-and-data-types.pdf:9,continue does not exit the loop like break does — it only skips to the next iteration.,continue does not exit the loop like break does — it only skips to the next iteration.,True,True,True
+pp1_q18,PP1/l2-variables-and-data-types.pdf:9,"break; exits the loop immediately, skipping any remaining iterations.","break; exits the loop immediately, skipping any remaining iterations.",True,True,True
+pp1_q18,PP1/l2-variables-and-data-types.pdf:9,continue; skips only the rest of the current iteration and moves to the next one.,continue; skips only the rest of the current iteration and moves to the next one.,True,True,True
+pp1_q19,PP1/l3-numeric-systems-bits-bitwise-operators.pdf:3,Decimal (base 10): the digits 0–9 — what humans use. Binary (base 2): only 0 and 1 — what the hardware actually stores. Hexadecimal (base 16): digits 0–9 then A–F — a compact way to write binary (each hex digit = 4 bits).,"Десятичная система имеет основание 10, двоичная — 2, шестнадцатеричная — 16.",True,True,True
+pp1_q20,PP1/l5-two-dimensional-arrays.pdf:5,Row-major order means the inner (column) index moves fastest.,Row-major order means the inner (column) index moves fastest.,True,True,True
+pp1_q21,PP1/l5-two-dimensional-arrays.pdf:4,A 2D array is declared with two sizes: rows then columns,Первый размер в объявлении двумерного массива обозначает строки.,True,True,True
+pp1_q22,PP1/l6-string.pdf:4,s.size() and s.length() return the same value — the number of characters — pick either consistently.,size() and length() report the number of characters in a string.,True,True,True
+pp1_q22,PP1/l6-string.pdf:4,"Both return an unsigned type, so comparing against a negative number silently misbehaves.",An unsigned type,True,True,True
+pp1_q23,PP1/l6-string.pdf:9,"s.find(""lo"") returns the index of the first match, or string::npos if not found.","string::npos означает, что подстрока не найдена.",True,True,True
+pp1_q24,PP1/l6-string.pdf:9,"s.substr(pos, len) extracts len characters starting at pos .","The first argument, pos, specifies the starting position in the string from which to begin extraction.",True,True,True
+pp1_q24,PP1/l6-string.pdf:9,"s.substr(pos, len) extracts len characters starting at pos .","The second argument, len, specifies the number of characters to extract from the starting position.",True,True,True
+pp1_q25,PP1/l7-functions.pdf:6,"Declaration (prototype): the function’s signature only, ending in a semicolon — tells the compiler it exists. Definition: the declaration plus the full body { ... } .","Объявление функции содержит только сигнатуру функции и заканчивается точкой с запятой, оно сообщает компилятору, что функция существует. Определение функции включает объявление и полное тело функции { ... }.",True,True,True
+pp1_q27,PP1/l7-functions.pdf:9,A local variable is declared inside a function (or block) and only exists there — it disappears when the function returns.,"Локальная переменная, объявленная внутри функции, исчезает после вызова функции.",True,True,True
+pp1_q29,PP1/l2-variables-and-data-types.pdf:9,"for (int i = 1; i <= 10; i++) { if (i % 2 == 0) continue; // skip evens if (i > 7) break; // stop early cout << i << "" ""; }",1 3 5 7,True,True,True
+pp1_q31,PP1/l5-two-dimensional-arrays.pdf:6,Main diagonal: the cells where row == col .,Индексы элементов главной диагонали определяются как row == col.,True,True,True
+pp1_q32,PP1/l6-string.pdf:9,"After cin >> x, a leftover newline sits in the input buffer.","Because after cin >> x, a newline character remains in the input buffer, and getline reads this leftover newline as an empty line.",True,True,True
+pp1_q33,PP1/l6-string.pdf:3,"string stars(5, '*'); → ""*****""","Создать строку из пяти звёздочек сразу через конструктор можно с помощью повторяющегося конструктора: string stars(5, '*');",True,True,True
+pp1_q34,PP1/l2-variables-and-data-types.pdf:6,"pow(x, y) → x^y, returns a double even for whole numbers.",double,True,True,True
+pp1_q35,PP1/l6-string.pdf:13,Laboratory work #6,6,True,True,False
+pp1_q35,PP1/l6-string.pdf:2,"find, getline, substr, erase, append and insert",метод substr,True,True,False
+pp1_q36,PP1/l7-functions.pdf:3,L7 — Functions,L7,True,True,True
+pp1_q36,PP1/l7-functions.pdf:3,"isalpha(), isdigit(), isalnum(), ispunct() (from <cctype> )",<cctype>,True,True,True
+pp1_q37,PP1/l2-variables-and-data-types.pdf:7,"string holds a sequence of characters in double quotes: ""Almaty"" — needs #include <string> .",Заголовочный файл #include <string> необходим для использования string.,True,True,True
+pp1_q37,PP1/l6-string.pdf:7,char last = s.back(); // 'U',Символ 'U',True,True,True
+pp1_q38,PP1/l5-two-dimensional-arrays.pdf:7,Array sort and reverse,sort and reverse,True,True,True
